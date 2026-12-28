@@ -1,0 +1,6167 @@
+{
+"P2": {},
+"P3": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/app.py": [
+"0c3468a16ac0c0ec13d1e61adc906a3823a8e0641174609e8ae3e5f9bbc18a11",
+146
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P4": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"3810935142950c061562dcde94e89811b0289316eac08ef5cac0c9aa7f3a1d3d",
+686
+],
+"lecture_helper/settings.py": [
+"320f95993acb4adbac8823711a8288da1bd98df065418f135e2e83877043d204",
+1647
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/controls.py": [
+"83c0a81ff5d867e2e0b36789257df2cb58c1fc2768b548316b428e94ed90ad28",
+1603
+],
+"lecture_helper/ui/main_window.py": [
+"7a0ee95cd45ca751f6e3cd7e51ced756c16e4c60a5a56ec279e7d3c6f8ea3201",
+1895
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/settings_dialog.py": [
+"955cb94d52b7e9e0726427e6a84aa52d06ce924128ef4c7315fd98cd0cca5ceb",
+2708
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P5": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"03ca5ba8c0b8308ee7080c8762157a46cdb3e06988145eacb147835b38e5d8ca",
+1566
+],
+"lecture_helper/audio/sources.py": [
+"4bc66d5d33cc6ca7736f8827109d392f3881c30220b76920e6d6d85e76900f27",
+4305
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"693eee45331b84612fe7d57bef25b85facb184d86bb08892b452a84ad8f4a4cd",
+1329
+],
+"lecture_helper/session.py": [
+"bbea8aed94699a8d8612572b9a953d3a45d6cefcf907c084461563ef6fede91b",
+8114
+],
+"lecture_helper/settings.py": [
+"320f95993acb4adbac8823711a8288da1bd98df065418f135e2e83877043d204",
+1647
+],
+"lecture_helper/store.py": [
+"599a661a6671323c249b0f496f8eecc4397afef9b9cf13acf36da234ed1a6574",
+5943
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/controls.py": [
+"1456cfb6a1a9f99f2c5391194105d99dd1fb71c2bbe689ac9853983e402f9b24",
+1894
+],
+"lecture_helper/ui/main_window.py": [
+"ea809ac45b383bda74e404e04174cf12a4937b88b14843cf33728d777679780c",
+4424
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/settings_dialog.py": [
+"955cb94d52b7e9e0726427e6a84aa52d06ce924128ef4c7315fd98cd0cca5ceb",
+2708
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P6": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"03ca5ba8c0b8308ee7080c8762157a46cdb3e06988145eacb147835b38e5d8ca",
+1566
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"4bc66d5d33cc6ca7736f8827109d392f3881c30220b76920e6d6d85e76900f27",
+4305
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"9accc7d64c7ce02d8282757b38a2d72f6a355407092a5ea19b9bca6bcf71b589",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"ea631f4a9a3a0b6ae90479a85d279adb4c074fc1ca39a553b884cc845b2f6e16",
+1562
+],
+"lecture_helper/session.py": [
+"ab204e836c598b76aa9763cab8360f8b34cf09cea7a9127ba9758f58d38e8fad",
+9529
+],
+"lecture_helper/settings.py": [
+"320f95993acb4adbac8823711a8288da1bd98df065418f135e2e83877043d204",
+1647
+],
+"lecture_helper/store.py": [
+"599a661a6671323c249b0f496f8eecc4397afef9b9cf13acf36da234ed1a6574",
+5943
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/controls.py": [
+"1456cfb6a1a9f99f2c5391194105d99dd1fb71c2bbe689ac9853983e402f9b24",
+1894
+],
+"lecture_helper/ui/main_window.py": [
+"f8903c9ebabe1e05d52ee36b6930e457122b54f9d2f13ab5e1abd17e5c178f66",
+4650
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/settings_dialog.py": [
+"955cb94d52b7e9e0726427e6a84aa52d06ce924128ef4c7315fd98cd0cca5ceb",
+2708
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P7": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/echo.py": [
+"3993038ed6da977843c9d7541a491eb5c603902ed5087d30d105430a89840164",
+1630
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"a6fd6aa8d610dd332003983ea6c3d879205f0d18521011648639992aac224397",
+1907
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"4bc66d5d33cc6ca7736f8827109d392f3881c30220b76920e6d6d85e76900f27",
+4305
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"14e2f271dbc6d9cb580a9017320976a10e3c849f6f8da76f132b6f5adb41e7bf",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"0ffb985109cdfd95bdde7fef79c29f0c445931f4dfe9e27d66c9d8befe642929",
+1795
+],
+"lecture_helper/session.py": [
+"efe911719af34555c71e14b99f3ec3f8800a85bf736b578f0262749bdcc35ea5",
+10525
+],
+"lecture_helper/settings.py": [
+"5fab4a6de4a7e7e865337c4c1e4215898de2d02c08148c8e66623f08be67af05",
+1676
+],
+"lecture_helper/store.py": [
+"599a661a6671323c249b0f496f8eecc4397afef9b9cf13acf36da234ed1a6574",
+5943
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/controls.py": [
+"1456cfb6a1a9f99f2c5391194105d99dd1fb71c2bbe689ac9853983e402f9b24",
+1894
+],
+"lecture_helper/ui/main_window.py": [
+"f8903c9ebabe1e05d52ee36b6930e457122b54f9d2f13ab5e1abd17e5c178f66",
+4650
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/settings_dialog.py": [
+"955cb94d52b7e9e0726427e6a84aa52d06ce924128ef4c7315fd98cd0cca5ceb",
+2708
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P8": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/echo.py": [
+"3993038ed6da977843c9d7541a491eb5c603902ed5087d30d105430a89840164",
+1630
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"a6fd6aa8d610dd332003983ea6c3d879205f0d18521011648639992aac224397",
+1907
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"30062a94d0f004c340e048d959f8b8ec7ab7311679a3cb8441dda528cd01542b",
+4376
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"14e2f271dbc6d9cb580a9017320976a10e3c849f6f8da76f132b6f5adb41e7bf",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"a749605b546d0acda81a2cc9c5e5c44f241bfb8a8d88a561e244f2ce74b44165",
+1958
+],
+"lecture_helper/session.py": [
+"02e15b7b1332ca87699eff4232e13fc4f29f4cc4e1b769b22216677bc5184cf1",
+12475
+],
+"lecture_helper/settings.py": [
+"5fab4a6de4a7e7e865337c4c1e4215898de2d02c08148c8e66623f08be67af05",
+1676
+],
+"lecture_helper/store.py": [
+"599a661a6671323c249b0f496f8eecc4397afef9b9cf13acf36da234ed1a6574",
+5943
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/controls.py": [
+"8a055c201ad7db5fda111f4da3066eb55d60c7df28a625962fa20df05ce6f829",
+3108
+],
+"lecture_helper/ui/main_window.py": [
+"ac952ada9b1815aaa529c5e84e53d0549b879ac8421ad9c57323bb9a821a4ac5",
+5853
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/screen_preview.py": [
+"c62814726aa6ccdb54fee60ef1daf296dbd763698eef0a11f1407916e6975b75",
+1980
+],
+"lecture_helper/ui/settings_dialog.py": [
+"955cb94d52b7e9e0726427e6a84aa52d06ce924128ef4c7315fd98cd0cca5ceb",
+2708
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P9": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/ai/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ai/cli.py": [
+"77ec16f95b172493f7f1ddd749a2ddc0c75ea2224edf2f47851b1a44d87dbd55",
+17488
+],
+"lecture_helper/ai/connections.py": [
+"749466bfbce1cebf8c90548765e654f3f075da06a0ee6fcd371834b9067e8cba",
+1889
+],
+"lecture_helper/ai/jobs.py": [
+"66f6201ac99070f8cfc25a5e642fad63a31f5a0124f177499711c1a63e9aa393",
+3038
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/echo.py": [
+"3993038ed6da977843c9d7541a491eb5c603902ed5087d30d105430a89840164",
+1630
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"a6fd6aa8d610dd332003983ea6c3d879205f0d18521011648639992aac224397",
+1907
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"30062a94d0f004c340e048d959f8b8ec7ab7311679a3cb8441dda528cd01542b",
+4376
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"14e2f271dbc6d9cb580a9017320976a10e3c849f6f8da76f132b6f5adb41e7bf",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"a749605b546d0acda81a2cc9c5e5c44f241bfb8a8d88a561e244f2ce74b44165",
+1958
+],
+"lecture_helper/session.py": [
+"02e15b7b1332ca87699eff4232e13fc4f29f4cc4e1b769b22216677bc5184cf1",
+12475
+],
+"lecture_helper/settings.py": [
+"5fab4a6de4a7e7e865337c4c1e4215898de2d02c08148c8e66623f08be67af05",
+1676
+],
+"lecture_helper/store.py": [
+"599a661a6671323c249b0f496f8eecc4397afef9b9cf13acf36da234ed1a6574",
+5943
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/controls.py": [
+"8a055c201ad7db5fda111f4da3066eb55d60c7df28a625962fa20df05ce6f829",
+3108
+],
+"lecture_helper/ui/main_window.py": [
+"ac952ada9b1815aaa529c5e84e53d0549b879ac8421ad9c57323bb9a821a4ac5",
+5853
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/screen_preview.py": [
+"c62814726aa6ccdb54fee60ef1daf296dbd763698eef0a11f1407916e6975b75",
+1980
+],
+"lecture_helper/ui/settings_dialog.py": [
+"cd73da83831c1fa0713b9295578d400b84ee9d23f79268dcd1994fa4a12fb860",
+8108
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P10": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/ai/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ai/cli.py": [
+"77ec16f95b172493f7f1ddd749a2ddc0c75ea2224edf2f47851b1a44d87dbd55",
+17488
+],
+"lecture_helper/ai/connections.py": [
+"749466bfbce1cebf8c90548765e654f3f075da06a0ee6fcd371834b9067e8cba",
+1889
+],
+"lecture_helper/ai/jobs.py": [
+"66f6201ac99070f8cfc25a5e642fad63a31f5a0124f177499711c1a63e9aa393",
+3038
+],
+"lecture_helper/ai/prompts/__init__.py": [
+"448b49e603269f0c847989554e4ef83925a92134024c320839ae4c2afb214c5f",
+188
+],
+"lecture_helper/ai/prompts/live_block.md": [
+"b09225cfcb3771c0f020b5f59b20ed595e0ee676f5de45edf39c547e6ac6fb8a",
+2307
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/echo.py": [
+"3993038ed6da977843c9d7541a491eb5c603902ed5087d30d105430a89840164",
+1630
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"a6fd6aa8d610dd332003983ea6c3d879205f0d18521011648639992aac224397",
+1907
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"30062a94d0f004c340e048d959f8b8ec7ab7311679a3cb8441dda528cd01542b",
+4376
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/features/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/features/live_notes.py": [
+"b8934417082e0faca1df3eec09ca76103bf8235b7a8c70a9c2c546d95dd42b8c",
+9952
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"14e2f271dbc6d9cb580a9017320976a10e3c849f6f8da76f132b6f5adb41e7bf",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"a749605b546d0acda81a2cc9c5e5c44f241bfb8a8d88a561e244f2ce74b44165",
+1958
+],
+"lecture_helper/session.py": [
+"02e15b7b1332ca87699eff4232e13fc4f29f4cc4e1b769b22216677bc5184cf1",
+12475
+],
+"lecture_helper/settings.py": [
+"5fab4a6de4a7e7e865337c4c1e4215898de2d02c08148c8e66623f08be67af05",
+1676
+],
+"lecture_helper/store.py": [
+"599a661a6671323c249b0f496f8eecc4397afef9b9cf13acf36da234ed1a6574",
+5943
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/controls.py": [
+"8a055c201ad7db5fda111f4da3066eb55d60c7df28a625962fa20df05ce6f829",
+3108
+],
+"lecture_helper/ui/main_window.py": [
+"0cd14fa9d2a4b92135ee5a94fc8144cf22729a6e1411710e6f2e4ea18328f313",
+7317
+],
+"lecture_helper/ui/markdown_view.py": [
+"9c685fed22e511fd39a7a7b692a7d744f6ce54797a57b028bfd55d876998313a",
+1597
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/screen_preview.py": [
+"c62814726aa6ccdb54fee60ef1daf296dbd763698eef0a11f1407916e6975b75",
+1980
+],
+"lecture_helper/ui/settings_dialog.py": [
+"cd73da83831c1fa0713b9295578d400b84ee9d23f79268dcd1994fa4a12fb860",
+8108
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P11": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/ai/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ai/cli.py": [
+"77ec16f95b172493f7f1ddd749a2ddc0c75ea2224edf2f47851b1a44d87dbd55",
+17488
+],
+"lecture_helper/ai/connections.py": [
+"749466bfbce1cebf8c90548765e654f3f075da06a0ee6fcd371834b9067e8cba",
+1889
+],
+"lecture_helper/ai/jobs.py": [
+"66f6201ac99070f8cfc25a5e642fad63a31f5a0124f177499711c1a63e9aa393",
+3038
+],
+"lecture_helper/ai/prompts/__init__.py": [
+"448b49e603269f0c847989554e4ef83925a92134024c320839ae4c2afb214c5f",
+188
+],
+"lecture_helper/ai/prompts/live_block.md": [
+"2ee13bfc143ebe608934266eac4cdecaec23017993eb9fb9fb621de39feec822",
+3362
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/echo.py": [
+"3993038ed6da977843c9d7541a491eb5c603902ed5087d30d105430a89840164",
+1630
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"a6fd6aa8d610dd332003983ea6c3d879205f0d18521011648639992aac224397",
+1907
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"30062a94d0f004c340e048d959f8b8ec7ab7311679a3cb8441dda528cd01542b",
+4376
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/features/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/features/cumulative.py": [
+"2f1f0cab3ade86fe23797e78b70ac0a7a0588456e7d164bc804be995d83c1b8d",
+3448
+],
+"lecture_helper/features/live_notes.py": [
+"18d66e1bb043ef44199935fe0efe5041edd0679a05acd0f8eb005b2aaf7be8de",
+11071
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"14e2f271dbc6d9cb580a9017320976a10e3c849f6f8da76f132b6f5adb41e7bf",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"a749605b546d0acda81a2cc9c5e5c44f241bfb8a8d88a561e244f2ce74b44165",
+1958
+],
+"lecture_helper/session.py": [
+"02e15b7b1332ca87699eff4232e13fc4f29f4cc4e1b769b22216677bc5184cf1",
+12475
+],
+"lecture_helper/settings.py": [
+"5fab4a6de4a7e7e865337c4c1e4215898de2d02c08148c8e66623f08be67af05",
+1676
+],
+"lecture_helper/store.py": [
+"599a661a6671323c249b0f496f8eecc4397afef9b9cf13acf36da234ed1a6574",
+5943
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/controls.py": [
+"8a055c201ad7db5fda111f4da3066eb55d60c7df28a625962fa20df05ce6f829",
+3108
+],
+"lecture_helper/ui/main_window.py": [
+"0c7f37cea6f0b9edca47d808707cfa9342fa545af5688c0158b5fd41fc3f7888",
+7561
+],
+"lecture_helper/ui/markdown_view.py": [
+"9c685fed22e511fd39a7a7b692a7d744f6ce54797a57b028bfd55d876998313a",
+1597
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/screen_preview.py": [
+"c62814726aa6ccdb54fee60ef1daf296dbd763698eef0a11f1407916e6975b75",
+1980
+],
+"lecture_helper/ui/settings_dialog.py": [
+"cd73da83831c1fa0713b9295578d400b84ee9d23f79268dcd1994fa4a12fb860",
+8108
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P12": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/ai/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ai/cli.py": [
+"77ec16f95b172493f7f1ddd749a2ddc0c75ea2224edf2f47851b1a44d87dbd55",
+17488
+],
+"lecture_helper/ai/connections.py": [
+"749466bfbce1cebf8c90548765e654f3f075da06a0ee6fcd371834b9067e8cba",
+1889
+],
+"lecture_helper/ai/jobs.py": [
+"66f6201ac99070f8cfc25a5e642fad63a31f5a0124f177499711c1a63e9aa393",
+3038
+],
+"lecture_helper/ai/prompts/__init__.py": [
+"448b49e603269f0c847989554e4ef83925a92134024c320839ae4c2afb214c5f",
+188
+],
+"lecture_helper/ai/prompts/live_block.md": [
+"7d6b2e7536e2ad33a6a6d00731433dfcb0f1d540d6242a0bc27b8d0b6d952c86",
+3937
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/echo.py": [
+"3993038ed6da977843c9d7541a491eb5c603902ed5087d30d105430a89840164",
+1630
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"a6fd6aa8d610dd332003983ea6c3d879205f0d18521011648639992aac224397",
+1907
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"30062a94d0f004c340e048d959f8b8ec7ab7311679a3cb8441dda528cd01542b",
+4376
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/features/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/features/cumulative.py": [
+"2f1f0cab3ade86fe23797e78b70ac0a7a0588456e7d164bc804be995d83c1b8d",
+3448
+],
+"lecture_helper/features/live_notes.py": [
+"f22afcc8aaec47a837e848645c2fb421c94afa71dcd4eca5e8695a07ccd67e70",
+12804
+],
+"lecture_helper/features/visual.py": [
+"31b928e02b58263a8bc470c9f8b8a6e4bb346ae5451d803d4230aaa7f3750989",
+1166
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"14e2f271dbc6d9cb580a9017320976a10e3c849f6f8da76f132b6f5adb41e7bf",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"a749605b546d0acda81a2cc9c5e5c44f241bfb8a8d88a561e244f2ce74b44165",
+1958
+],
+"lecture_helper/session.py": [
+"02e15b7b1332ca87699eff4232e13fc4f29f4cc4e1b769b22216677bc5184cf1",
+12475
+],
+"lecture_helper/settings.py": [
+"4ddab92d7e9abc187baf137a48b5da4767a1988a2c37fd80c50599af0be857e8",
+1745
+],
+"lecture_helper/store.py": [
+"599a661a6671323c249b0f496f8eecc4397afef9b9cf13acf36da234ed1a6574",
+5943
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/controls.py": [
+"8e6191919e16a2f1465b07b519dd6c022d059f3743e2b821909d84e788926b24",
+3170
+],
+"lecture_helper/ui/main_window.py": [
+"8f58e9ff09542634e6ca4e79c310e26fbc67aaed6360e69a1a2e799343ceec5d",
+8441
+],
+"lecture_helper/ui/markdown_view.py": [
+"9c685fed22e511fd39a7a7b692a7d744f6ce54797a57b028bfd55d876998313a",
+1597
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/screen_context.py": [
+"6dd5a0cc533d58798d69ab347bd8348708f57d0821a0ef296d8d2e80b775958f",
+1753
+],
+"lecture_helper/ui/screen_preview.py": [
+"c62814726aa6ccdb54fee60ef1daf296dbd763698eef0a11f1407916e6975b75",
+1980
+],
+"lecture_helper/ui/settings_dialog.py": [
+"cd73da83831c1fa0713b9295578d400b84ee9d23f79268dcd1994fa4a12fb860",
+8108
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P13": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/ai/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ai/cli.py": [
+"77ec16f95b172493f7f1ddd749a2ddc0c75ea2224edf2f47851b1a44d87dbd55",
+17488
+],
+"lecture_helper/ai/connections.py": [
+"749466bfbce1cebf8c90548765e654f3f075da06a0ee6fcd371834b9067e8cba",
+1889
+],
+"lecture_helper/ai/jobs.py": [
+"66f6201ac99070f8cfc25a5e642fad63a31f5a0124f177499711c1a63e9aa393",
+3038
+],
+"lecture_helper/ai/prompts/__init__.py": [
+"448b49e603269f0c847989554e4ef83925a92134024c320839ae4c2afb214c5f",
+188
+],
+"lecture_helper/ai/prompts/live_block.md": [
+"bc944690472ca2c268b211b3c4163f246287d527cd93fc94d99d40322372c3c6",
+4540
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/echo.py": [
+"3993038ed6da977843c9d7541a491eb5c603902ed5087d30d105430a89840164",
+1630
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"a6fd6aa8d610dd332003983ea6c3d879205f0d18521011648639992aac224397",
+1907
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"30062a94d0f004c340e048d959f8b8ec7ab7311679a3cb8441dda528cd01542b",
+4376
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/features/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/features/cumulative.py": [
+"2f1f0cab3ade86fe23797e78b70ac0a7a0588456e7d164bc804be995d83c1b8d",
+3448
+],
+"lecture_helper/features/live_notes.py": [
+"754065cf63a1cd45e5ee7f8dc2e5dfa1d0d12e39b26ec3ccf0152238071e32e8",
+13917
+],
+"lecture_helper/features/replay.py": [
+"e73509a41337898417ced27fa8a1b276b36c25bf5ad35876f854012b9f59a4b5",
+1488
+],
+"lecture_helper/features/visual.py": [
+"31b928e02b58263a8bc470c9f8b8a6e4bb346ae5451d803d4230aaa7f3750989",
+1166
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"14e2f271dbc6d9cb580a9017320976a10e3c849f6f8da76f132b6f5adb41e7bf",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"a749605b546d0acda81a2cc9c5e5c44f241bfb8a8d88a561e244f2ce74b44165",
+1958
+],
+"lecture_helper/session.py": [
+"02e15b7b1332ca87699eff4232e13fc4f29f4cc4e1b769b22216677bc5184cf1",
+12475
+],
+"lecture_helper/settings.py": [
+"4ddab92d7e9abc187baf137a48b5da4767a1988a2c37fd80c50599af0be857e8",
+1745
+],
+"lecture_helper/store.py": [
+"599a661a6671323c249b0f496f8eecc4397afef9b9cf13acf36da234ed1a6574",
+5943
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/controls.py": [
+"8e6191919e16a2f1465b07b519dd6c022d059f3743e2b821909d84e788926b24",
+3170
+],
+"lecture_helper/ui/main_window.py": [
+"8f58e9ff09542634e6ca4e79c310e26fbc67aaed6360e69a1a2e799343ceec5d",
+8441
+],
+"lecture_helper/ui/markdown_view.py": [
+"9c685fed22e511fd39a7a7b692a7d744f6ce54797a57b028bfd55d876998313a",
+1597
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/screen_context.py": [
+"6dd5a0cc533d58798d69ab347bd8348708f57d0821a0ef296d8d2e80b775958f",
+1753
+],
+"lecture_helper/ui/screen_preview.py": [
+"c62814726aa6ccdb54fee60ef1daf296dbd763698eef0a11f1407916e6975b75",
+1980
+],
+"lecture_helper/ui/settings_dialog.py": [
+"cd73da83831c1fa0713b9295578d400b84ee9d23f79268dcd1994fa4a12fb860",
+8108
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P14": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/ai/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ai/cli.py": [
+"77ec16f95b172493f7f1ddd749a2ddc0c75ea2224edf2f47851b1a44d87dbd55",
+17488
+],
+"lecture_helper/ai/connections.py": [
+"1417b5fdf7479d62400d322024049d10e0f28b55923928aac7d08021cc9646ab",
+2252
+],
+"lecture_helper/ai/jobs.py": [
+"66f6201ac99070f8cfc25a5e642fad63a31f5a0124f177499711c1a63e9aa393",
+3038
+],
+"lecture_helper/ai/prompts/__init__.py": [
+"448b49e603269f0c847989554e4ef83925a92134024c320839ae4c2afb214c5f",
+188
+],
+"lecture_helper/ai/prompts/live_block.md": [
+"bc944690472ca2c268b211b3c4163f246287d527cd93fc94d99d40322372c3c6",
+4540
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/echo.py": [
+"3993038ed6da977843c9d7541a491eb5c603902ed5087d30d105430a89840164",
+1630
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"a6fd6aa8d610dd332003983ea6c3d879205f0d18521011648639992aac224397",
+1907
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"30062a94d0f004c340e048d959f8b8ec7ab7311679a3cb8441dda528cd01542b",
+4376
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/features/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/features/cumulative.py": [
+"2f1f0cab3ade86fe23797e78b70ac0a7a0588456e7d164bc804be995d83c1b8d",
+3448
+],
+"lecture_helper/features/live_notes.py": [
+"754065cf63a1cd45e5ee7f8dc2e5dfa1d0d12e39b26ec3ccf0152238071e32e8",
+13917
+],
+"lecture_helper/features/replay.py": [
+"e73509a41337898417ced27fa8a1b276b36c25bf5ad35876f854012b9f59a4b5",
+1488
+],
+"lecture_helper/features/visual.py": [
+"31b928e02b58263a8bc470c9f8b8a6e4bb346ae5451d803d4230aaa7f3750989",
+1166
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"14e2f271dbc6d9cb580a9017320976a10e3c849f6f8da76f132b6f5adb41e7bf",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"a749605b546d0acda81a2cc9c5e5c44f241bfb8a8d88a561e244f2ce74b44165",
+1958
+],
+"lecture_helper/session.py": [
+"02e15b7b1332ca87699eff4232e13fc4f29f4cc4e1b769b22216677bc5184cf1",
+12475
+],
+"lecture_helper/settings.py": [
+"4ddab92d7e9abc187baf137a48b5da4767a1988a2c37fd80c50599af0be857e8",
+1745
+],
+"lecture_helper/store.py": [
+"599a661a6671323c249b0f496f8eecc4397afef9b9cf13acf36da234ed1a6574",
+5943
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/controls.py": [
+"8e6191919e16a2f1465b07b519dd6c022d059f3743e2b821909d84e788926b24",
+3170
+],
+"lecture_helper/ui/main_window.py": [
+"8f58e9ff09542634e6ca4e79c310e26fbc67aaed6360e69a1a2e799343ceec5d",
+8441
+],
+"lecture_helper/ui/markdown_view.py": [
+"9c685fed22e511fd39a7a7b692a7d744f6ce54797a57b028bfd55d876998313a",
+1597
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/screen_context.py": [
+"6dd5a0cc533d58798d69ab347bd8348708f57d0821a0ef296d8d2e80b775958f",
+1753
+],
+"lecture_helper/ui/screen_preview.py": [
+"c62814726aa6ccdb54fee60ef1daf296dbd763698eef0a11f1407916e6975b75",
+1980
+],
+"lecture_helper/ui/settings_dialog.py": [
+"890552308205437681a3b6b31415197fee2908943712559cd84f856696cb0008",
+11962
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P15": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/ai/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ai/cli.py": [
+"77ec16f95b172493f7f1ddd749a2ddc0c75ea2224edf2f47851b1a44d87dbd55",
+17488
+],
+"lecture_helper/ai/connections.py": [
+"1417b5fdf7479d62400d322024049d10e0f28b55923928aac7d08021cc9646ab",
+2252
+],
+"lecture_helper/ai/jobs.py": [
+"66f6201ac99070f8cfc25a5e642fad63a31f5a0124f177499711c1a63e9aa393",
+3038
+],
+"lecture_helper/ai/prompts/__init__.py": [
+"448b49e603269f0c847989554e4ef83925a92134024c320839ae4c2afb214c5f",
+188
+],
+"lecture_helper/ai/prompts/live_block.md": [
+"b53763418c140145876dcdae590925088b3f6432e6dec6d26ea720ced1c84f9c",
+5015
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/echo.py": [
+"3993038ed6da977843c9d7541a491eb5c603902ed5087d30d105430a89840164",
+1630
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"a6fd6aa8d610dd332003983ea6c3d879205f0d18521011648639992aac224397",
+1907
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"30062a94d0f004c340e048d959f8b8ec7ab7311679a3cb8441dda528cd01542b",
+4376
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/features/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/features/cumulative.py": [
+"2f1f0cab3ade86fe23797e78b70ac0a7a0588456e7d164bc804be995d83c1b8d",
+3448
+],
+"lecture_helper/features/live_notes.py": [
+"cbccf6571ed5c3c69b94373361d6021bc2a31c1c033bafce4803c4cfd8610dbd",
+14566
+],
+"lecture_helper/features/questions.py": [
+"6365007fe1612d94b3030b93b0a8ad04d66428bbd40bd70c26e5c026a48fadfe",
+1863
+],
+"lecture_helper/features/replay.py": [
+"e73509a41337898417ced27fa8a1b276b36c25bf5ad35876f854012b9f59a4b5",
+1488
+],
+"lecture_helper/features/visual.py": [
+"31b928e02b58263a8bc470c9f8b8a6e4bb346ae5451d803d4230aaa7f3750989",
+1166
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"14e2f271dbc6d9cb580a9017320976a10e3c849f6f8da76f132b6f5adb41e7bf",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"a749605b546d0acda81a2cc9c5e5c44f241bfb8a8d88a561e244f2ce74b44165",
+1958
+],
+"lecture_helper/session.py": [
+"02e15b7b1332ca87699eff4232e13fc4f29f4cc4e1b769b22216677bc5184cf1",
+12475
+],
+"lecture_helper/settings.py": [
+"4ddab92d7e9abc187baf137a48b5da4767a1988a2c37fd80c50599af0be857e8",
+1745
+],
+"lecture_helper/store.py": [
+"599a661a6671323c249b0f496f8eecc4397afef9b9cf13acf36da234ed1a6574",
+5943
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/controls.py": [
+"8e6191919e16a2f1465b07b519dd6c022d059f3743e2b821909d84e788926b24",
+3170
+],
+"lecture_helper/ui/main_window.py": [
+"229b3f933ea77fc2caf329e1fc533d11c8b94badecc41e6ccce5f78c7edf204f",
+9317
+],
+"lecture_helper/ui/markdown_view.py": [
+"9c685fed22e511fd39a7a7b692a7d744f6ce54797a57b028bfd55d876998313a",
+1597
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/questions_panel.py": [
+"f03bd8a5e98397e721426336f7a5e6ee7a6cd4251baf16015b787b182e68b343",
+4167
+],
+"lecture_helper/ui/screen_context.py": [
+"6dd5a0cc533d58798d69ab347bd8348708f57d0821a0ef296d8d2e80b775958f",
+1753
+],
+"lecture_helper/ui/screen_preview.py": [
+"c62814726aa6ccdb54fee60ef1daf296dbd763698eef0a11f1407916e6975b75",
+1980
+],
+"lecture_helper/ui/settings_dialog.py": [
+"890552308205437681a3b6b31415197fee2908943712559cd84f856696cb0008",
+11962
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P16": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/ai/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ai/cli.py": [
+"77ec16f95b172493f7f1ddd749a2ddc0c75ea2224edf2f47851b1a44d87dbd55",
+17488
+],
+"lecture_helper/ai/connections.py": [
+"1417b5fdf7479d62400d322024049d10e0f28b55923928aac7d08021cc9646ab",
+2252
+],
+"lecture_helper/ai/jobs.py": [
+"66f6201ac99070f8cfc25a5e642fad63a31f5a0124f177499711c1a63e9aa393",
+3038
+],
+"lecture_helper/ai/prompts/__init__.py": [
+"448b49e603269f0c847989554e4ef83925a92134024c320839ae4c2afb214c5f",
+188
+],
+"lecture_helper/ai/prompts/live_block.md": [
+"4aa470c951432e86d769fe1ae7c0b1893db5accf3c1a1b1d2b2c59c810d7bf8a",
+6496
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/echo.py": [
+"3993038ed6da977843c9d7541a491eb5c603902ed5087d30d105430a89840164",
+1630
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"a6fd6aa8d610dd332003983ea6c3d879205f0d18521011648639992aac224397",
+1907
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"30062a94d0f004c340e048d959f8b8ec7ab7311679a3cb8441dda528cd01542b",
+4376
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/features/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/features/cumulative.py": [
+"2f1f0cab3ade86fe23797e78b70ac0a7a0588456e7d164bc804be995d83c1b8d",
+3448
+],
+"lecture_helper/features/live_notes.py": [
+"d3acbbad5d1edf67063a8372ba090539b568bd34ffac15956b9a766de5d62487",
+15214
+],
+"lecture_helper/features/questions.py": [
+"4e44e4f76eb54d9a01eda6862c012d73e6eb150159e2063c1350779884a6cc25",
+2637
+],
+"lecture_helper/features/replay.py": [
+"e73509a41337898417ced27fa8a1b276b36c25bf5ad35876f854012b9f59a4b5",
+1488
+],
+"lecture_helper/features/visual.py": [
+"31b928e02b58263a8bc470c9f8b8a6e4bb346ae5451d803d4230aaa7f3750989",
+1166
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"14e2f271dbc6d9cb580a9017320976a10e3c849f6f8da76f132b6f5adb41e7bf",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"a749605b546d0acda81a2cc9c5e5c44f241bfb8a8d88a561e244f2ce74b44165",
+1958
+],
+"lecture_helper/session.py": [
+"02e15b7b1332ca87699eff4232e13fc4f29f4cc4e1b769b22216677bc5184cf1",
+12475
+],
+"lecture_helper/settings.py": [
+"4ddab92d7e9abc187baf137a48b5da4767a1988a2c37fd80c50599af0be857e8",
+1745
+],
+"lecture_helper/store.py": [
+"599a661a6671323c249b0f496f8eecc4397afef9b9cf13acf36da234ed1a6574",
+5943
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/controls.py": [
+"8e6191919e16a2f1465b07b519dd6c022d059f3743e2b821909d84e788926b24",
+3170
+],
+"lecture_helper/ui/main_window.py": [
+"229b3f933ea77fc2caf329e1fc533d11c8b94badecc41e6ccce5f78c7edf204f",
+9317
+],
+"lecture_helper/ui/markdown_view.py": [
+"9c685fed22e511fd39a7a7b692a7d744f6ce54797a57b028bfd55d876998313a",
+1597
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/questions_panel.py": [
+"84841f096ca3926b82f972d60124aa76ea9e2dea562346bc6a4d0deb4b76c0cd",
+5140
+],
+"lecture_helper/ui/screen_context.py": [
+"6dd5a0cc533d58798d69ab347bd8348708f57d0821a0ef296d8d2e80b775958f",
+1753
+],
+"lecture_helper/ui/screen_preview.py": [
+"c62814726aa6ccdb54fee60ef1daf296dbd763698eef0a11f1407916e6975b75",
+1980
+],
+"lecture_helper/ui/settings_dialog.py": [
+"890552308205437681a3b6b31415197fee2908943712559cd84f856696cb0008",
+11962
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P17": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/ai/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ai/cli.py": [
+"77ec16f95b172493f7f1ddd749a2ddc0c75ea2224edf2f47851b1a44d87dbd55",
+17488
+],
+"lecture_helper/ai/connections.py": [
+"1417b5fdf7479d62400d322024049d10e0f28b55923928aac7d08021cc9646ab",
+2252
+],
+"lecture_helper/ai/jobs.py": [
+"66f6201ac99070f8cfc25a5e642fad63a31f5a0124f177499711c1a63e9aa393",
+3038
+],
+"lecture_helper/ai/prompts/__init__.py": [
+"448b49e603269f0c847989554e4ef83925a92134024c320839ae4c2afb214c5f",
+188
+],
+"lecture_helper/ai/prompts/live_block.md": [
+"1de82264a947380b47b9986b2d86cd5c68181be2c72b1598f6cebb5dfe12cf4c",
+6761
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/echo.py": [
+"3993038ed6da977843c9d7541a491eb5c603902ed5087d30d105430a89840164",
+1630
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"a6fd6aa8d610dd332003983ea6c3d879205f0d18521011648639992aac224397",
+1907
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"30062a94d0f004c340e048d959f8b8ec7ab7311679a3cb8441dda528cd01542b",
+4376
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/features/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/features/cumulative.py": [
+"2f1f0cab3ade86fe23797e78b70ac0a7a0588456e7d164bc804be995d83c1b8d",
+3448
+],
+"lecture_helper/features/live_notes.py": [
+"1d1aea0cad4d281f3f5d3b20cf6273f8f6d245fc0032bdae0da6ef57638b7d3a",
+15420
+],
+"lecture_helper/features/questions.py": [
+"4e44e4f76eb54d9a01eda6862c012d73e6eb150159e2063c1350779884a6cc25",
+2637
+],
+"lecture_helper/features/replay.py": [
+"e73509a41337898417ced27fa8a1b276b36c25bf5ad35876f854012b9f59a4b5",
+1488
+],
+"lecture_helper/features/visual.py": [
+"31b928e02b58263a8bc470c9f8b8a6e4bb346ae5451d803d4230aaa7f3750989",
+1166
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"14e2f271dbc6d9cb580a9017320976a10e3c849f6f8da76f132b6f5adb41e7bf",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"a749605b546d0acda81a2cc9c5e5c44f241bfb8a8d88a561e244f2ce74b44165",
+1958
+],
+"lecture_helper/session.py": [
+"5d39ab7eaace40314de4f81283c2da21d37cd4813bbdfd3043226ca39b2d7116",
+12923
+],
+"lecture_helper/settings.py": [
+"4ddab92d7e9abc187baf137a48b5da4767a1988a2c37fd80c50599af0be857e8",
+1745
+],
+"lecture_helper/store.py": [
+"599a661a6671323c249b0f496f8eecc4397afef9b9cf13acf36da234ed1a6574",
+5943
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/controls.py": [
+"8e6191919e16a2f1465b07b519dd6c022d059f3743e2b821909d84e788926b24",
+3170
+],
+"lecture_helper/ui/main_window.py": [
+"9a6be4ce17479f1a9e7c0e6505647756580571b7941b31a69df20ad213a4ea8e",
+9840
+],
+"lecture_helper/ui/markdown_view.py": [
+"9c685fed22e511fd39a7a7b692a7d744f6ce54797a57b028bfd55d876998313a",
+1597
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/questions_panel.py": [
+"84841f096ca3926b82f972d60124aa76ea9e2dea562346bc6a4d0deb4b76c0cd",
+5140
+],
+"lecture_helper/ui/screen_context.py": [
+"6dd5a0cc533d58798d69ab347bd8348708f57d0821a0ef296d8d2e80b775958f",
+1753
+],
+"lecture_helper/ui/screen_preview.py": [
+"c62814726aa6ccdb54fee60ef1daf296dbd763698eef0a11f1407916e6975b75",
+1980
+],
+"lecture_helper/ui/settings_dialog.py": [
+"b174d3ee47412825bf09316de813003e8ff5340975724a4ca162d76adbed4ab5",
+13738
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P18": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/ai/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ai/cli.py": [
+"77ec16f95b172493f7f1ddd749a2ddc0c75ea2224edf2f47851b1a44d87dbd55",
+17488
+],
+"lecture_helper/ai/connections.py": [
+"1417b5fdf7479d62400d322024049d10e0f28b55923928aac7d08021cc9646ab",
+2252
+],
+"lecture_helper/ai/jobs.py": [
+"66f6201ac99070f8cfc25a5e642fad63a31f5a0124f177499711c1a63e9aa393",
+3038
+],
+"lecture_helper/ai/prompts/__init__.py": [
+"448b49e603269f0c847989554e4ef83925a92134024c320839ae4c2afb214c5f",
+188
+],
+"lecture_helper/ai/prompts/live_block.md": [
+"1de82264a947380b47b9986b2d86cd5c68181be2c72b1598f6cebb5dfe12cf4c",
+6761
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/echo.py": [
+"3993038ed6da977843c9d7541a491eb5c603902ed5087d30d105430a89840164",
+1630
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"a6fd6aa8d610dd332003983ea6c3d879205f0d18521011648639992aac224397",
+1907
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"30062a94d0f004c340e048d959f8b8ec7ab7311679a3cb8441dda528cd01542b",
+4376
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/features/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/features/cumulative.py": [
+"2f1f0cab3ade86fe23797e78b70ac0a7a0588456e7d164bc804be995d83c1b8d",
+3448
+],
+"lecture_helper/features/live_notes.py": [
+"1d1aea0cad4d281f3f5d3b20cf6273f8f6d245fc0032bdae0da6ef57638b7d3a",
+15420
+],
+"lecture_helper/features/questions.py": [
+"4e44e4f76eb54d9a01eda6862c012d73e6eb150159e2063c1350779884a6cc25",
+2637
+],
+"lecture_helper/features/replay.py": [
+"e73509a41337898417ced27fa8a1b276b36c25bf5ad35876f854012b9f59a4b5",
+1488
+],
+"lecture_helper/features/visual.py": [
+"31b928e02b58263a8bc470c9f8b8a6e4bb346ae5451d803d4230aaa7f3750989",
+1166
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"14e2f271dbc6d9cb580a9017320976a10e3c849f6f8da76f132b6f5adb41e7bf",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"a749605b546d0acda81a2cc9c5e5c44f241bfb8a8d88a561e244f2ce74b44165",
+1958
+],
+"lecture_helper/session.py": [
+"5d39ab7eaace40314de4f81283c2da21d37cd4813bbdfd3043226ca39b2d7116",
+12923
+],
+"lecture_helper/settings.py": [
+"4ddab92d7e9abc187baf137a48b5da4767a1988a2c37fd80c50599af0be857e8",
+1745
+],
+"lecture_helper/store.py": [
+"599a661a6671323c249b0f496f8eecc4397afef9b9cf13acf36da234ed1a6574",
+5943
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/controls.py": [
+"8e6191919e16a2f1465b07b519dd6c022d059f3743e2b821909d84e788926b24",
+3170
+],
+"lecture_helper/ui/main_window.py": [
+"fc65e831af78de1751349ea377a916439ed8ade48f9f9e0c6446a0374a2f5405",
+9877
+],
+"lecture_helper/ui/markdown_view.py": [
+"9c685fed22e511fd39a7a7b692a7d744f6ce54797a57b028bfd55d876998313a",
+1597
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/questions_panel.py": [
+"3faec29b129b124c2ea0819c2d022ad06bc468a2e2cb5fe573b1589f5079db98",
+6592
+],
+"lecture_helper/ui/screen_context.py": [
+"6dd5a0cc533d58798d69ab347bd8348708f57d0821a0ef296d8d2e80b775958f",
+1753
+],
+"lecture_helper/ui/screen_preview.py": [
+"c62814726aa6ccdb54fee60ef1daf296dbd763698eef0a11f1407916e6975b75",
+1980
+],
+"lecture_helper/ui/settings_dialog.py": [
+"b174d3ee47412825bf09316de813003e8ff5340975724a4ca162d76adbed4ab5",
+13738
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P19": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/ai/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ai/cli.py": [
+"77ec16f95b172493f7f1ddd749a2ddc0c75ea2224edf2f47851b1a44d87dbd55",
+17488
+],
+"lecture_helper/ai/connections.py": [
+"1417b5fdf7479d62400d322024049d10e0f28b55923928aac7d08021cc9646ab",
+2252
+],
+"lecture_helper/ai/jobs.py": [
+"66f6201ac99070f8cfc25a5e642fad63a31f5a0124f177499711c1a63e9aa393",
+3038
+],
+"lecture_helper/ai/prompts/__init__.py": [
+"448b49e603269f0c847989554e4ef83925a92134024c320839ae4c2afb214c5f",
+188
+],
+"lecture_helper/ai/prompts/live_block.md": [
+"01465a32ed56e42780789b4d460c4ca6966f442703521851829aef4d8b18adc8",
+7144
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/echo.py": [
+"3993038ed6da977843c9d7541a491eb5c603902ed5087d30d105430a89840164",
+1630
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"a6fd6aa8d610dd332003983ea6c3d879205f0d18521011648639992aac224397",
+1907
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"30062a94d0f004c340e048d959f8b8ec7ab7311679a3cb8441dda528cd01542b",
+4376
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/features/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/features/cumulative.py": [
+"2f1f0cab3ade86fe23797e78b70ac0a7a0588456e7d164bc804be995d83c1b8d",
+3448
+],
+"lecture_helper/features/feedback.py": [
+"5009714cadbc94355d77b9f6dd92de6b90538e498d558dc0ca38b2475783842b",
+1693
+],
+"lecture_helper/features/live_notes.py": [
+"a86860369182f6ef173cd0ba9e596857f9b432550c66ac6ce82656ba59bcfc46",
+15516
+],
+"lecture_helper/features/questions.py": [
+"4e44e4f76eb54d9a01eda6862c012d73e6eb150159e2063c1350779884a6cc25",
+2637
+],
+"lecture_helper/features/replay.py": [
+"e73509a41337898417ced27fa8a1b276b36c25bf5ad35876f854012b9f59a4b5",
+1488
+],
+"lecture_helper/features/visual.py": [
+"31b928e02b58263a8bc470c9f8b8a6e4bb346ae5451d803d4230aaa7f3750989",
+1166
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"14e2f271dbc6d9cb580a9017320976a10e3c849f6f8da76f132b6f5adb41e7bf",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"a749605b546d0acda81a2cc9c5e5c44f241bfb8a8d88a561e244f2ce74b44165",
+1958
+],
+"lecture_helper/session.py": [
+"5d39ab7eaace40314de4f81283c2da21d37cd4813bbdfd3043226ca39b2d7116",
+12923
+],
+"lecture_helper/settings.py": [
+"4ddab92d7e9abc187baf137a48b5da4767a1988a2c37fd80c50599af0be857e8",
+1745
+],
+"lecture_helper/store.py": [
+"599a661a6671323c249b0f496f8eecc4397afef9b9cf13acf36da234ed1a6574",
+5943
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/controls.py": [
+"8e6191919e16a2f1465b07b519dd6c022d059f3743e2b821909d84e788926b24",
+3170
+],
+"lecture_helper/ui/main_window.py": [
+"fc65e831af78de1751349ea377a916439ed8ade48f9f9e0c6446a0374a2f5405",
+9877
+],
+"lecture_helper/ui/markdown_view.py": [
+"9c685fed22e511fd39a7a7b692a7d744f6ce54797a57b028bfd55d876998313a",
+1597
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/questions_panel.py": [
+"f997b4187a9f60a90cfd9f39aaa2528d0edb2f27b2adc51c021b7bbb65f2b9a4",
+10323
+],
+"lecture_helper/ui/screen_context.py": [
+"6dd5a0cc533d58798d69ab347bd8348708f57d0821a0ef296d8d2e80b775958f",
+1753
+],
+"lecture_helper/ui/screen_preview.py": [
+"c62814726aa6ccdb54fee60ef1daf296dbd763698eef0a11f1407916e6975b75",
+1980
+],
+"lecture_helper/ui/settings_dialog.py": [
+"b174d3ee47412825bf09316de813003e8ff5340975724a4ca162d76adbed4ab5",
+13738
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P20": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/ai/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ai/cli.py": [
+"77ec16f95b172493f7f1ddd749a2ddc0c75ea2224edf2f47851b1a44d87dbd55",
+17488
+],
+"lecture_helper/ai/connections.py": [
+"1417b5fdf7479d62400d322024049d10e0f28b55923928aac7d08021cc9646ab",
+2252
+],
+"lecture_helper/ai/jobs.py": [
+"66f6201ac99070f8cfc25a5e642fad63a31f5a0124f177499711c1a63e9aa393",
+3038
+],
+"lecture_helper/ai/prompts/__init__.py": [
+"448b49e603269f0c847989554e4ef83925a92134024c320839ae4c2afb214c5f",
+188
+],
+"lecture_helper/ai/prompts/chat.md": [
+"de8e7a10a92fff84f5de818af571ce82ee380af2a2d291f4b9e042b980b6047e",
+791
+],
+"lecture_helper/ai/prompts/live_block.md": [
+"01465a32ed56e42780789b4d460c4ca6966f442703521851829aef4d8b18adc8",
+7144
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/echo.py": [
+"3993038ed6da977843c9d7541a491eb5c603902ed5087d30d105430a89840164",
+1630
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"a6fd6aa8d610dd332003983ea6c3d879205f0d18521011648639992aac224397",
+1907
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"30062a94d0f004c340e048d959f8b8ec7ab7311679a3cb8441dda528cd01542b",
+4376
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/features/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/features/chat.py": [
+"40bf8cede71bf8a91160c259b971e4873bbbed318a7f02fd2553e3eafe59f9c4",
+1974
+],
+"lecture_helper/features/cumulative.py": [
+"2f1f0cab3ade86fe23797e78b70ac0a7a0588456e7d164bc804be995d83c1b8d",
+3448
+],
+"lecture_helper/features/feedback.py": [
+"5009714cadbc94355d77b9f6dd92de6b90538e498d558dc0ca38b2475783842b",
+1693
+],
+"lecture_helper/features/live_notes.py": [
+"a86860369182f6ef173cd0ba9e596857f9b432550c66ac6ce82656ba59bcfc46",
+15516
+],
+"lecture_helper/features/questions.py": [
+"4e44e4f76eb54d9a01eda6862c012d73e6eb150159e2063c1350779884a6cc25",
+2637
+],
+"lecture_helper/features/replay.py": [
+"e73509a41337898417ced27fa8a1b276b36c25bf5ad35876f854012b9f59a4b5",
+1488
+],
+"lecture_helper/features/visual.py": [
+"31b928e02b58263a8bc470c9f8b8a6e4bb346ae5451d803d4230aaa7f3750989",
+1166
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"14e2f271dbc6d9cb580a9017320976a10e3c849f6f8da76f132b6f5adb41e7bf",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"a749605b546d0acda81a2cc9c5e5c44f241bfb8a8d88a561e244f2ce74b44165",
+1958
+],
+"lecture_helper/session.py": [
+"5d39ab7eaace40314de4f81283c2da21d37cd4813bbdfd3043226ca39b2d7116",
+12923
+],
+"lecture_helper/settings.py": [
+"4ddab92d7e9abc187baf137a48b5da4767a1988a2c37fd80c50599af0be857e8",
+1745
+],
+"lecture_helper/store.py": [
+"599a661a6671323c249b0f496f8eecc4397afef9b9cf13acf36da234ed1a6574",
+5943
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/chat_panel.py": [
+"1a43567fc6b83243fd1155fffbc7ff2f7c49b0d1166ec2cf491e98d0f2cd6c36",
+4225
+],
+"lecture_helper/ui/controls.py": [
+"8e6191919e16a2f1465b07b519dd6c022d059f3743e2b821909d84e788926b24",
+3170
+],
+"lecture_helper/ui/main_window.py": [
+"33d9048712b71d6a8d73021b49182c92f9e1034d8513827ce3be151fe6706624",
+12699
+],
+"lecture_helper/ui/markdown_view.py": [
+"9c685fed22e511fd39a7a7b692a7d744f6ce54797a57b028bfd55d876998313a",
+1597
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/questions_panel.py": [
+"f997b4187a9f60a90cfd9f39aaa2528d0edb2f27b2adc51c021b7bbb65f2b9a4",
+10323
+],
+"lecture_helper/ui/screen_context.py": [
+"6dd5a0cc533d58798d69ab347bd8348708f57d0821a0ef296d8d2e80b775958f",
+1753
+],
+"lecture_helper/ui/screen_preview.py": [
+"c62814726aa6ccdb54fee60ef1daf296dbd763698eef0a11f1407916e6975b75",
+1980
+],
+"lecture_helper/ui/settings_dialog.py": [
+"b174d3ee47412825bf09316de813003e8ff5340975724a4ca162d76adbed4ab5",
+13738
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P21": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/ai/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ai/cli.py": [
+"77ec16f95b172493f7f1ddd749a2ddc0c75ea2224edf2f47851b1a44d87dbd55",
+17488
+],
+"lecture_helper/ai/connections.py": [
+"1417b5fdf7479d62400d322024049d10e0f28b55923928aac7d08021cc9646ab",
+2252
+],
+"lecture_helper/ai/jobs.py": [
+"66f6201ac99070f8cfc25a5e642fad63a31f5a0124f177499711c1a63e9aa393",
+3038
+],
+"lecture_helper/ai/prompts/__init__.py": [
+"448b49e603269f0c847989554e4ef83925a92134024c320839ae4c2afb214c5f",
+188
+],
+"lecture_helper/ai/prompts/chat.md": [
+"de8e7a10a92fff84f5de818af571ce82ee380af2a2d291f4b9e042b980b6047e",
+791
+],
+"lecture_helper/ai/prompts/live_block.md": [
+"01465a32ed56e42780789b4d460c4ca6966f442703521851829aef4d8b18adc8",
+7144
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/echo.py": [
+"3993038ed6da977843c9d7541a491eb5c603902ed5087d30d105430a89840164",
+1630
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"a6fd6aa8d610dd332003983ea6c3d879205f0d18521011648639992aac224397",
+1907
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"30062a94d0f004c340e048d959f8b8ec7ab7311679a3cb8441dda528cd01542b",
+4376
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/features/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/features/chat.py": [
+"40bf8cede71bf8a91160c259b971e4873bbbed318a7f02fd2553e3eafe59f9c4",
+1974
+],
+"lecture_helper/features/cumulative.py": [
+"2f1f0cab3ade86fe23797e78b70ac0a7a0588456e7d164bc804be995d83c1b8d",
+3448
+],
+"lecture_helper/features/feedback.py": [
+"5009714cadbc94355d77b9f6dd92de6b90538e498d558dc0ca38b2475783842b",
+1693
+],
+"lecture_helper/features/live_notes.py": [
+"a86860369182f6ef173cd0ba9e596857f9b432550c66ac6ce82656ba59bcfc46",
+15516
+],
+"lecture_helper/features/notes.py": [
+"5c41e4343969a8d33097a31b2caf71bb3fb59e1ad1f844bcade1224f0ccd4c56",
+4709
+],
+"lecture_helper/features/questions.py": [
+"4e44e4f76eb54d9a01eda6862c012d73e6eb150159e2063c1350779884a6cc25",
+2637
+],
+"lecture_helper/features/replay.py": [
+"e73509a41337898417ced27fa8a1b276b36c25bf5ad35876f854012b9f59a4b5",
+1488
+],
+"lecture_helper/features/visual.py": [
+"31b928e02b58263a8bc470c9f8b8a6e4bb346ae5451d803d4230aaa7f3750989",
+1166
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"14e2f271dbc6d9cb580a9017320976a10e3c849f6f8da76f132b6f5adb41e7bf",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"a749605b546d0acda81a2cc9c5e5c44f241bfb8a8d88a561e244f2ce74b44165",
+1958
+],
+"lecture_helper/session.py": [
+"5d39ab7eaace40314de4f81283c2da21d37cd4813bbdfd3043226ca39b2d7116",
+12923
+],
+"lecture_helper/settings.py": [
+"4ddab92d7e9abc187baf137a48b5da4767a1988a2c37fd80c50599af0be857e8",
+1745
+],
+"lecture_helper/store.py": [
+"599a661a6671323c249b0f496f8eecc4397afef9b9cf13acf36da234ed1a6574",
+5943
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/chat_panel.py": [
+"1a43567fc6b83243fd1155fffbc7ff2f7c49b0d1166ec2cf491e98d0f2cd6c36",
+4225
+],
+"lecture_helper/ui/controls.py": [
+"8e6191919e16a2f1465b07b519dd6c022d059f3743e2b821909d84e788926b24",
+3170
+],
+"lecture_helper/ui/main_window.py": [
+"049db5f29b38bbd0d21b8ace1a38423f3f1c037ff3f04b3210098ca29d38a7d1",
+13329
+],
+"lecture_helper/ui/markdown_view.py": [
+"9c685fed22e511fd39a7a7b692a7d744f6ce54797a57b028bfd55d876998313a",
+1597
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/notes_panel.py": [
+"f2a74ceec2e84ec1a33b8e0eaec8e45cf2d86dad38be34cace61c78017f676e6",
+10475
+],
+"lecture_helper/ui/questions_panel.py": [
+"f997b4187a9f60a90cfd9f39aaa2528d0edb2f27b2adc51c021b7bbb65f2b9a4",
+10323
+],
+"lecture_helper/ui/screen_context.py": [
+"6dd5a0cc533d58798d69ab347bd8348708f57d0821a0ef296d8d2e80b775958f",
+1753
+],
+"lecture_helper/ui/screen_preview.py": [
+"c62814726aa6ccdb54fee60ef1daf296dbd763698eef0a11f1407916e6975b75",
+1980
+],
+"lecture_helper/ui/settings_dialog.py": [
+"b174d3ee47412825bf09316de813003e8ff5340975724a4ca162d76adbed4ab5",
+13738
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P22": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/ai/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ai/cli.py": [
+"77ec16f95b172493f7f1ddd749a2ddc0c75ea2224edf2f47851b1a44d87dbd55",
+17488
+],
+"lecture_helper/ai/connections.py": [
+"1417b5fdf7479d62400d322024049d10e0f28b55923928aac7d08021cc9646ab",
+2252
+],
+"lecture_helper/ai/jobs.py": [
+"66f6201ac99070f8cfc25a5e642fad63a31f5a0124f177499711c1a63e9aa393",
+3038
+],
+"lecture_helper/ai/prompts/__init__.py": [
+"448b49e603269f0c847989554e4ef83925a92134024c320839ae4c2afb214c5f",
+188
+],
+"lecture_helper/ai/prompts/chat.md": [
+"de8e7a10a92fff84f5de818af571ce82ee380af2a2d291f4b9e042b980b6047e",
+791
+],
+"lecture_helper/ai/prompts/live_block.md": [
+"01465a32ed56e42780789b4d460c4ca6966f442703521851829aef4d8b18adc8",
+7144
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/echo.py": [
+"3993038ed6da977843c9d7541a491eb5c603902ed5087d30d105430a89840164",
+1630
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"a6fd6aa8d610dd332003983ea6c3d879205f0d18521011648639992aac224397",
+1907
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"30062a94d0f004c340e048d959f8b8ec7ab7311679a3cb8441dda528cd01542b",
+4376
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/features/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/features/chat.py": [
+"40bf8cede71bf8a91160c259b971e4873bbbed318a7f02fd2553e3eafe59f9c4",
+1974
+],
+"lecture_helper/features/cumulative.py": [
+"2f1f0cab3ade86fe23797e78b70ac0a7a0588456e7d164bc804be995d83c1b8d",
+3448
+],
+"lecture_helper/features/feedback.py": [
+"5009714cadbc94355d77b9f6dd92de6b90538e498d558dc0ca38b2475783842b",
+1693
+],
+"lecture_helper/features/live_notes.py": [
+"a86860369182f6ef173cd0ba9e596857f9b432550c66ac6ce82656ba59bcfc46",
+15516
+],
+"lecture_helper/features/notes.py": [
+"5c41e4343969a8d33097a31b2caf71bb3fb59e1ad1f844bcade1224f0ccd4c56",
+4709
+],
+"lecture_helper/features/questions.py": [
+"4e44e4f76eb54d9a01eda6862c012d73e6eb150159e2063c1350779884a6cc25",
+2637
+],
+"lecture_helper/features/replay.py": [
+"e73509a41337898417ced27fa8a1b276b36c25bf5ad35876f854012b9f59a4b5",
+1488
+],
+"lecture_helper/features/visual.py": [
+"31b928e02b58263a8bc470c9f8b8a6e4bb346ae5451d803d4230aaa7f3750989",
+1166
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"14e2f271dbc6d9cb580a9017320976a10e3c849f6f8da76f132b6f5adb41e7bf",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"a749605b546d0acda81a2cc9c5e5c44f241bfb8a8d88a561e244f2ce74b44165",
+1958
+],
+"lecture_helper/session.py": [
+"5d39ab7eaace40314de4f81283c2da21d37cd4813bbdfd3043226ca39b2d7116",
+12923
+],
+"lecture_helper/settings.py": [
+"4ddab92d7e9abc187baf137a48b5da4767a1988a2c37fd80c50599af0be857e8",
+1745
+],
+"lecture_helper/store.py": [
+"599a661a6671323c249b0f496f8eecc4397afef9b9cf13acf36da234ed1a6574",
+5943
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/chat_panel.py": [
+"1a43567fc6b83243fd1155fffbc7ff2f7c49b0d1166ec2cf491e98d0f2cd6c36",
+4225
+],
+"lecture_helper/ui/controls.py": [
+"8e6191919e16a2f1465b07b519dd6c022d059f3743e2b821909d84e788926b24",
+3170
+],
+"lecture_helper/ui/main_window.py": [
+"a90c16ccf27f47598aefc839da176bc33616c547cfe7613a49680da5727375b5",
+14892
+],
+"lecture_helper/ui/markdown_view.py": [
+"9c685fed22e511fd39a7a7b692a7d744f6ce54797a57b028bfd55d876998313a",
+1597
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/notes_panel.py": [
+"560d52c344c04ddd095c23ab13bf3543c9847b200153b899fcf196c5e031367c",
+10751
+],
+"lecture_helper/ui/notes_window.py": [
+"00d962a1111cd8483df95f8ca04356e1d0129748d6137b3e24b8a33b510cdc79",
+2293
+],
+"lecture_helper/ui/questions_panel.py": [
+"f997b4187a9f60a90cfd9f39aaa2528d0edb2f27b2adc51c021b7bbb65f2b9a4",
+10323
+],
+"lecture_helper/ui/screen_context.py": [
+"6dd5a0cc533d58798d69ab347bd8348708f57d0821a0ef296d8d2e80b775958f",
+1753
+],
+"lecture_helper/ui/screen_preview.py": [
+"c62814726aa6ccdb54fee60ef1daf296dbd763698eef0a11f1407916e6975b75",
+1980
+],
+"lecture_helper/ui/settings_dialog.py": [
+"b174d3ee47412825bf09316de813003e8ff5340975724a4ca162d76adbed4ab5",
+13738
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P23": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/ai/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ai/cli.py": [
+"77ec16f95b172493f7f1ddd749a2ddc0c75ea2224edf2f47851b1a44d87dbd55",
+17488
+],
+"lecture_helper/ai/connections.py": [
+"1417b5fdf7479d62400d322024049d10e0f28b55923928aac7d08021cc9646ab",
+2252
+],
+"lecture_helper/ai/jobs.py": [
+"66f6201ac99070f8cfc25a5e642fad63a31f5a0124f177499711c1a63e9aa393",
+3038
+],
+"lecture_helper/ai/prompts/__init__.py": [
+"448b49e603269f0c847989554e4ef83925a92134024c320839ae4c2afb214c5f",
+188
+],
+"lecture_helper/ai/prompts/chat.md": [
+"de8e7a10a92fff84f5de818af571ce82ee380af2a2d291f4b9e042b980b6047e",
+791
+],
+"lecture_helper/ai/prompts/live_block.md": [
+"01465a32ed56e42780789b4d460c4ca6966f442703521851829aef4d8b18adc8",
+7144
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/echo.py": [
+"3993038ed6da977843c9d7541a491eb5c603902ed5087d30d105430a89840164",
+1630
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"a6fd6aa8d610dd332003983ea6c3d879205f0d18521011648639992aac224397",
+1907
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"30062a94d0f004c340e048d959f8b8ec7ab7311679a3cb8441dda528cd01542b",
+4376
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/features/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/features/chat.py": [
+"40bf8cede71bf8a91160c259b971e4873bbbed318a7f02fd2553e3eafe59f9c4",
+1974
+],
+"lecture_helper/features/cumulative.py": [
+"2f1f0cab3ade86fe23797e78b70ac0a7a0588456e7d164bc804be995d83c1b8d",
+3448
+],
+"lecture_helper/features/feedback.py": [
+"5009714cadbc94355d77b9f6dd92de6b90538e498d558dc0ca38b2475783842b",
+1693
+],
+"lecture_helper/features/live_notes.py": [
+"a86860369182f6ef173cd0ba9e596857f9b432550c66ac6ce82656ba59bcfc46",
+15516
+],
+"lecture_helper/features/notes.py": [
+"cb28d7bf3dd5371cdd8813bbcba74e91dd5aff542650cbb8d00bd428a8a8d4f0",
+7442
+],
+"lecture_helper/features/questions.py": [
+"4e44e4f76eb54d9a01eda6862c012d73e6eb150159e2063c1350779884a6cc25",
+2637
+],
+"lecture_helper/features/replay.py": [
+"e73509a41337898417ced27fa8a1b276b36c25bf5ad35876f854012b9f59a4b5",
+1488
+],
+"lecture_helper/features/visual.py": [
+"31b928e02b58263a8bc470c9f8b8a6e4bb346ae5451d803d4230aaa7f3750989",
+1166
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"14e2f271dbc6d9cb580a9017320976a10e3c849f6f8da76f132b6f5adb41e7bf",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"a749605b546d0acda81a2cc9c5e5c44f241bfb8a8d88a561e244f2ce74b44165",
+1958
+],
+"lecture_helper/session.py": [
+"5d39ab7eaace40314de4f81283c2da21d37cd4813bbdfd3043226ca39b2d7116",
+12923
+],
+"lecture_helper/settings.py": [
+"4ddab92d7e9abc187baf137a48b5da4767a1988a2c37fd80c50599af0be857e8",
+1745
+],
+"lecture_helper/store.py": [
+"599a661a6671323c249b0f496f8eecc4397afef9b9cf13acf36da234ed1a6574",
+5943
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/chat_panel.py": [
+"1a43567fc6b83243fd1155fffbc7ff2f7c49b0d1166ec2cf491e98d0f2cd6c36",
+4225
+],
+"lecture_helper/ui/controls.py": [
+"8e6191919e16a2f1465b07b519dd6c022d059f3743e2b821909d84e788926b24",
+3170
+],
+"lecture_helper/ui/main_window.py": [
+"a90c16ccf27f47598aefc839da176bc33616c547cfe7613a49680da5727375b5",
+14892
+],
+"lecture_helper/ui/markdown_view.py": [
+"9c685fed22e511fd39a7a7b692a7d744f6ce54797a57b028bfd55d876998313a",
+1597
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/notes_panel.py": [
+"5627516d897af669761bbc2be9ed5ef066663080769abfcbea47c33cc18a27af",
+14204
+],
+"lecture_helper/ui/notes_window.py": [
+"00d962a1111cd8483df95f8ca04356e1d0129748d6137b3e24b8a33b510cdc79",
+2293
+],
+"lecture_helper/ui/questions_panel.py": [
+"f997b4187a9f60a90cfd9f39aaa2528d0edb2f27b2adc51c021b7bbb65f2b9a4",
+10323
+],
+"lecture_helper/ui/screen_context.py": [
+"6dd5a0cc533d58798d69ab347bd8348708f57d0821a0ef296d8d2e80b775958f",
+1753
+],
+"lecture_helper/ui/screen_preview.py": [
+"c62814726aa6ccdb54fee60ef1daf296dbd763698eef0a11f1407916e6975b75",
+1980
+],
+"lecture_helper/ui/settings_dialog.py": [
+"b174d3ee47412825bf09316de813003e8ff5340975724a4ca162d76adbed4ab5",
+13738
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P24": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/ai/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ai/cli.py": [
+"77ec16f95b172493f7f1ddd749a2ddc0c75ea2224edf2f47851b1a44d87dbd55",
+17488
+],
+"lecture_helper/ai/connections.py": [
+"1417b5fdf7479d62400d322024049d10e0f28b55923928aac7d08021cc9646ab",
+2252
+],
+"lecture_helper/ai/jobs.py": [
+"66f6201ac99070f8cfc25a5e642fad63a31f5a0124f177499711c1a63e9aa393",
+3038
+],
+"lecture_helper/ai/prompts/__init__.py": [
+"448b49e603269f0c847989554e4ef83925a92134024c320839ae4c2afb214c5f",
+188
+],
+"lecture_helper/ai/prompts/chat.md": [
+"de8e7a10a92fff84f5de818af571ce82ee380af2a2d291f4b9e042b980b6047e",
+791
+],
+"lecture_helper/ai/prompts/final_doc.md": [
+"333817208a7c545ee8e4dbb1b627f984b2dc703e2aa5358188749e6d7fca69d7",
+11074
+],
+"lecture_helper/ai/prompts/live_block.md": [
+"01465a32ed56e42780789b4d460c4ca6966f442703521851829aef4d8b18adc8",
+7144
+],
+"lecture_helper/ai/prompts/title.md": [
+"9061072da35a67e4dbb8a0e4a403159c3c7f653860aabd839ae424b9639daaa9",
+766
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/echo.py": [
+"3993038ed6da977843c9d7541a491eb5c603902ed5087d30d105430a89840164",
+1630
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"a6fd6aa8d610dd332003983ea6c3d879205f0d18521011648639992aac224397",
+1907
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"30062a94d0f004c340e048d959f8b8ec7ab7311679a3cb8441dda528cd01542b",
+4376
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/features/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/features/chat.py": [
+"40bf8cede71bf8a91160c259b971e4873bbbed318a7f02fd2553e3eafe59f9c4",
+1974
+],
+"lecture_helper/features/cumulative.py": [
+"2f1f0cab3ade86fe23797e78b70ac0a7a0588456e7d164bc804be995d83c1b8d",
+3448
+],
+"lecture_helper/features/feedback.py": [
+"5009714cadbc94355d77b9f6dd92de6b90538e498d558dc0ca38b2475783842b",
+1693
+],
+"lecture_helper/features/final_doc.py": [
+"4338292f5222048adc0fd0e99146fb54e7200fdb4c3886998b8d756c0fbf1eb6",
+5526
+],
+"lecture_helper/features/live_notes.py": [
+"a86860369182f6ef173cd0ba9e596857f9b432550c66ac6ce82656ba59bcfc46",
+15516
+],
+"lecture_helper/features/notes.py": [
+"cb28d7bf3dd5371cdd8813bbcba74e91dd5aff542650cbb8d00bd428a8a8d4f0",
+7442
+],
+"lecture_helper/features/questions.py": [
+"4e44e4f76eb54d9a01eda6862c012d73e6eb150159e2063c1350779884a6cc25",
+2637
+],
+"lecture_helper/features/replay.py": [
+"e73509a41337898417ced27fa8a1b276b36c25bf5ad35876f854012b9f59a4b5",
+1488
+],
+"lecture_helper/features/title.py": [
+"1d119fccd53ddc4d8de7895816255764f8d478db8217ac19bfa21e054751a8b5",
+2202
+],
+"lecture_helper/features/visual.py": [
+"31b928e02b58263a8bc470c9f8b8a6e4bb346ae5451d803d4230aaa7f3750989",
+1166
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"14e2f271dbc6d9cb580a9017320976a10e3c849f6f8da76f132b6f5adb41e7bf",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"a749605b546d0acda81a2cc9c5e5c44f241bfb8a8d88a561e244f2ce74b44165",
+1958
+],
+"lecture_helper/session.py": [
+"5d39ab7eaace40314de4f81283c2da21d37cd4813bbdfd3043226ca39b2d7116",
+12923
+],
+"lecture_helper/settings.py": [
+"4ddab92d7e9abc187baf137a48b5da4767a1988a2c37fd80c50599af0be857e8",
+1745
+],
+"lecture_helper/store.py": [
+"599a661a6671323c249b0f496f8eecc4397afef9b9cf13acf36da234ed1a6574",
+5943
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/chat_panel.py": [
+"1a43567fc6b83243fd1155fffbc7ff2f7c49b0d1166ec2cf491e98d0f2cd6c36",
+4225
+],
+"lecture_helper/ui/controls.py": [
+"8e6191919e16a2f1465b07b519dd6c022d059f3743e2b821909d84e788926b24",
+3170
+],
+"lecture_helper/ui/main_window.py": [
+"1e0cda584d6b9e68ab619b376428756db11a459dd7b3482b740a5d45fe016638",
+17541
+],
+"lecture_helper/ui/markdown_view.py": [
+"9c685fed22e511fd39a7a7b692a7d744f6ce54797a57b028bfd55d876998313a",
+1597
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/notes_panel.py": [
+"5627516d897af669761bbc2be9ed5ef066663080769abfcbea47c33cc18a27af",
+14204
+],
+"lecture_helper/ui/notes_window.py": [
+"00d962a1111cd8483df95f8ca04356e1d0129748d6137b3e24b8a33b510cdc79",
+2293
+],
+"lecture_helper/ui/questions_panel.py": [
+"f997b4187a9f60a90cfd9f39aaa2528d0edb2f27b2adc51c021b7bbb65f2b9a4",
+10323
+],
+"lecture_helper/ui/screen_context.py": [
+"6dd5a0cc533d58798d69ab347bd8348708f57d0821a0ef296d8d2e80b775958f",
+1753
+],
+"lecture_helper/ui/screen_preview.py": [
+"c62814726aa6ccdb54fee60ef1daf296dbd763698eef0a11f1407916e6975b75",
+1980
+],
+"lecture_helper/ui/settings_dialog.py": [
+"b174d3ee47412825bf09316de813003e8ff5340975724a4ca162d76adbed4ab5",
+13738
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P25": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/ai/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ai/cli.py": [
+"77ec16f95b172493f7f1ddd749a2ddc0c75ea2224edf2f47851b1a44d87dbd55",
+17488
+],
+"lecture_helper/ai/connections.py": [
+"1417b5fdf7479d62400d322024049d10e0f28b55923928aac7d08021cc9646ab",
+2252
+],
+"lecture_helper/ai/jobs.py": [
+"777aa2a110b4e9557e09fa6ff76835f71adb9a1240102a3048281eea9fc1aa79",
+3222
+],
+"lecture_helper/ai/prompts/__init__.py": [
+"448b49e603269f0c847989554e4ef83925a92134024c320839ae4c2afb214c5f",
+188
+],
+"lecture_helper/ai/prompts/chat.md": [
+"de8e7a10a92fff84f5de818af571ce82ee380af2a2d291f4b9e042b980b6047e",
+791
+],
+"lecture_helper/ai/prompts/final_doc.md": [
+"333817208a7c545ee8e4dbb1b627f984b2dc703e2aa5358188749e6d7fca69d7",
+11074
+],
+"lecture_helper/ai/prompts/live_block.md": [
+"01465a32ed56e42780789b4d460c4ca6966f442703521851829aef4d8b18adc8",
+7144
+],
+"lecture_helper/ai/prompts/title.md": [
+"9061072da35a67e4dbb8a0e4a403159c3c7f653860aabd839ae424b9639daaa9",
+766
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/echo.py": [
+"3993038ed6da977843c9d7541a491eb5c603902ed5087d30d105430a89840164",
+1630
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"a6fd6aa8d610dd332003983ea6c3d879205f0d18521011648639992aac224397",
+1907
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"30062a94d0f004c340e048d959f8b8ec7ab7311679a3cb8441dda528cd01542b",
+4376
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/features/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/features/chat.py": [
+"40bf8cede71bf8a91160c259b971e4873bbbed318a7f02fd2553e3eafe59f9c4",
+1974
+],
+"lecture_helper/features/cumulative.py": [
+"2f1f0cab3ade86fe23797e78b70ac0a7a0588456e7d164bc804be995d83c1b8d",
+3448
+],
+"lecture_helper/features/feedback.py": [
+"5009714cadbc94355d77b9f6dd92de6b90538e498d558dc0ca38b2475783842b",
+1693
+],
+"lecture_helper/features/final_doc.py": [
+"be011c5f7e3b8984dd53a4b95869056fdcacd9bc310377fc442afa6d56388346",
+5577
+],
+"lecture_helper/features/live_notes.py": [
+"9535549164eedab6b9f971128afeac0f7cb9bcfcff808e57665ab086f79b17fc",
+16381
+],
+"lecture_helper/features/notes.py": [
+"cb28d7bf3dd5371cdd8813bbcba74e91dd5aff542650cbb8d00bd428a8a8d4f0",
+7442
+],
+"lecture_helper/features/questions.py": [
+"4e44e4f76eb54d9a01eda6862c012d73e6eb150159e2063c1350779884a6cc25",
+2637
+],
+"lecture_helper/features/replay.py": [
+"e73509a41337898417ced27fa8a1b276b36c25bf5ad35876f854012b9f59a4b5",
+1488
+],
+"lecture_helper/features/title.py": [
+"1d119fccd53ddc4d8de7895816255764f8d478db8217ac19bfa21e054751a8b5",
+2202
+],
+"lecture_helper/features/visual.py": [
+"31b928e02b58263a8bc470c9f8b8a6e4bb346ae5451d803d4230aaa7f3750989",
+1166
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"14e2f271dbc6d9cb580a9017320976a10e3c849f6f8da76f132b6f5adb41e7bf",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"a749605b546d0acda81a2cc9c5e5c44f241bfb8a8d88a561e244f2ce74b44165",
+1958
+],
+"lecture_helper/session.py": [
+"5d39ab7eaace40314de4f81283c2da21d37cd4813bbdfd3043226ca39b2d7116",
+12923
+],
+"lecture_helper/settings.py": [
+"4ddab92d7e9abc187baf137a48b5da4767a1988a2c37fd80c50599af0be857e8",
+1745
+],
+"lecture_helper/store.py": [
+"599a661a6671323c249b0f496f8eecc4397afef9b9cf13acf36da234ed1a6574",
+5943
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/chat_panel.py": [
+"1a43567fc6b83243fd1155fffbc7ff2f7c49b0d1166ec2cf491e98d0f2cd6c36",
+4225
+],
+"lecture_helper/ui/controls.py": [
+"8e6191919e16a2f1465b07b519dd6c022d059f3743e2b821909d84e788926b24",
+3170
+],
+"lecture_helper/ui/editor.py": [
+"d88b6f3f222b4ae97c37801d7e2a8f172c8287413dd8ed8d0124ffeefbba55eb",
+3011
+],
+"lecture_helper/ui/main_window.py": [
+"d27ccb2b8eddfd0fb2410ba91315e8a3d97a5a5a0d9402205d41293c9170a637",
+19589
+],
+"lecture_helper/ui/markdown_view.py": [
+"9c685fed22e511fd39a7a7b692a7d744f6ce54797a57b028bfd55d876998313a",
+1597
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/notes_panel.py": [
+"5627516d897af669761bbc2be9ed5ef066663080769abfcbea47c33cc18a27af",
+14204
+],
+"lecture_helper/ui/notes_window.py": [
+"00d962a1111cd8483df95f8ca04356e1d0129748d6137b3e24b8a33b510cdc79",
+2293
+],
+"lecture_helper/ui/questions_panel.py": [
+"f997b4187a9f60a90cfd9f39aaa2528d0edb2f27b2adc51c021b7bbb65f2b9a4",
+10323
+],
+"lecture_helper/ui/screen_context.py": [
+"6dd5a0cc533d58798d69ab347bd8348708f57d0821a0ef296d8d2e80b775958f",
+1753
+],
+"lecture_helper/ui/screen_preview.py": [
+"c62814726aa6ccdb54fee60ef1daf296dbd763698eef0a11f1407916e6975b75",
+1980
+],
+"lecture_helper/ui/settings_dialog.py": [
+"b174d3ee47412825bf09316de813003e8ff5340975724a4ca162d76adbed4ab5",
+13738
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P26": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/ai/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ai/cli.py": [
+"77ec16f95b172493f7f1ddd749a2ddc0c75ea2224edf2f47851b1a44d87dbd55",
+17488
+],
+"lecture_helper/ai/connections.py": [
+"1417b5fdf7479d62400d322024049d10e0f28b55923928aac7d08021cc9646ab",
+2252
+],
+"lecture_helper/ai/jobs.py": [
+"4e7f46caa613b901615c01c20d88144c55b66756d4918b93077009e42a84120f",
+3607
+],
+"lecture_helper/ai/prompts/__init__.py": [
+"448b49e603269f0c847989554e4ef83925a92134024c320839ae4c2afb214c5f",
+188
+],
+"lecture_helper/ai/prompts/chat.md": [
+"de8e7a10a92fff84f5de818af571ce82ee380af2a2d291f4b9e042b980b6047e",
+791
+],
+"lecture_helper/ai/prompts/final_doc.md": [
+"333817208a7c545ee8e4dbb1b627f984b2dc703e2aa5358188749e6d7fca69d7",
+11074
+],
+"lecture_helper/ai/prompts/live_block.md": [
+"01465a32ed56e42780789b4d460c4ca6966f442703521851829aef4d8b18adc8",
+7144
+],
+"lecture_helper/ai/prompts/title.md": [
+"9061072da35a67e4dbb8a0e4a403159c3c7f653860aabd839ae424b9639daaa9",
+766
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/echo.py": [
+"3993038ed6da977843c9d7541a491eb5c603902ed5087d30d105430a89840164",
+1630
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"a6fd6aa8d610dd332003983ea6c3d879205f0d18521011648639992aac224397",
+1907
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"30062a94d0f004c340e048d959f8b8ec7ab7311679a3cb8441dda528cd01542b",
+4376
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/features/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/features/chat.py": [
+"40bf8cede71bf8a91160c259b971e4873bbbed318a7f02fd2553e3eafe59f9c4",
+1974
+],
+"lecture_helper/features/cumulative.py": [
+"2f1f0cab3ade86fe23797e78b70ac0a7a0588456e7d164bc804be995d83c1b8d",
+3448
+],
+"lecture_helper/features/feedback.py": [
+"5009714cadbc94355d77b9f6dd92de6b90538e498d558dc0ca38b2475783842b",
+1693
+],
+"lecture_helper/features/final_doc.py": [
+"be011c5f7e3b8984dd53a4b95869056fdcacd9bc310377fc442afa6d56388346",
+5577
+],
+"lecture_helper/features/live_notes.py": [
+"9535549164eedab6b9f971128afeac0f7cb9bcfcff808e57665ab086f79b17fc",
+16381
+],
+"lecture_helper/features/notes.py": [
+"cb28d7bf3dd5371cdd8813bbcba74e91dd5aff542650cbb8d00bd428a8a8d4f0",
+7442
+],
+"lecture_helper/features/notion_clip.py": [
+"47120a3b98828aba2d366c0eaeaef5d15805992a6ebb0a65f691853572a17956",
+14431
+],
+"lecture_helper/features/questions.py": [
+"4e44e4f76eb54d9a01eda6862c012d73e6eb150159e2063c1350779884a6cc25",
+2637
+],
+"lecture_helper/features/replay.py": [
+"e73509a41337898417ced27fa8a1b276b36c25bf5ad35876f854012b9f59a4b5",
+1488
+],
+"lecture_helper/features/title.py": [
+"1d119fccd53ddc4d8de7895816255764f8d478db8217ac19bfa21e054751a8b5",
+2202
+],
+"lecture_helper/features/visual.py": [
+"31b928e02b58263a8bc470c9f8b8a6e4bb346ae5451d803d4230aaa7f3750989",
+1166
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"14e2f271dbc6d9cb580a9017320976a10e3c849f6f8da76f132b6f5adb41e7bf",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"a749605b546d0acda81a2cc9c5e5c44f241bfb8a8d88a561e244f2ce74b44165",
+1958
+],
+"lecture_helper/session.py": [
+"5d39ab7eaace40314de4f81283c2da21d37cd4813bbdfd3043226ca39b2d7116",
+12923
+],
+"lecture_helper/settings.py": [
+"4ddab92d7e9abc187baf137a48b5da4767a1988a2c37fd80c50599af0be857e8",
+1745
+],
+"lecture_helper/store.py": [
+"599a661a6671323c249b0f496f8eecc4397afef9b9cf13acf36da234ed1a6574",
+5943
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/chat_panel.py": [
+"1a43567fc6b83243fd1155fffbc7ff2f7c49b0d1166ec2cf491e98d0f2cd6c36",
+4225
+],
+"lecture_helper/ui/controls.py": [
+"8e6191919e16a2f1465b07b519dd6c022d059f3743e2b821909d84e788926b24",
+3170
+],
+"lecture_helper/ui/editor.py": [
+"d88b6f3f222b4ae97c37801d7e2a8f172c8287413dd8ed8d0124ffeefbba55eb",
+3011
+],
+"lecture_helper/ui/main_window.py": [
+"1635b6cf076de739b105d416a9d4914688e2febba6052bc4d7ccee46f616f44b",
+20285
+],
+"lecture_helper/ui/markdown_view.py": [
+"4885d54458fd6792f7b37e0383b77d6513861bf8a3bf0226aa4105324062ad76",
+2300
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/notes_panel.py": [
+"5627516d897af669761bbc2be9ed5ef066663080769abfcbea47c33cc18a27af",
+14204
+],
+"lecture_helper/ui/notes_window.py": [
+"00d962a1111cd8483df95f8ca04356e1d0129748d6137b3e24b8a33b510cdc79",
+2293
+],
+"lecture_helper/ui/questions_panel.py": [
+"f997b4187a9f60a90cfd9f39aaa2528d0edb2f27b2adc51c021b7bbb65f2b9a4",
+10323
+],
+"lecture_helper/ui/screen_context.py": [
+"6dd5a0cc533d58798d69ab347bd8348708f57d0821a0ef296d8d2e80b775958f",
+1753
+],
+"lecture_helper/ui/screen_preview.py": [
+"c62814726aa6ccdb54fee60ef1daf296dbd763698eef0a11f1407916e6975b75",
+1980
+],
+"lecture_helper/ui/settings_dialog.py": [
+"b174d3ee47412825bf09316de813003e8ff5340975724a4ca162d76adbed4ab5",
+13738
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P27": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/ai/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ai/cli.py": [
+"77ec16f95b172493f7f1ddd749a2ddc0c75ea2224edf2f47851b1a44d87dbd55",
+17488
+],
+"lecture_helper/ai/connections.py": [
+"1417b5fdf7479d62400d322024049d10e0f28b55923928aac7d08021cc9646ab",
+2252
+],
+"lecture_helper/ai/jobs.py": [
+"4e7f46caa613b901615c01c20d88144c55b66756d4918b93077009e42a84120f",
+3607
+],
+"lecture_helper/ai/prompts/__init__.py": [
+"448b49e603269f0c847989554e4ef83925a92134024c320839ae4c2afb214c5f",
+188
+],
+"lecture_helper/ai/prompts/chat.md": [
+"de8e7a10a92fff84f5de818af571ce82ee380af2a2d291f4b9e042b980b6047e",
+791
+],
+"lecture_helper/ai/prompts/final_doc.md": [
+"333817208a7c545ee8e4dbb1b627f984b2dc703e2aa5358188749e6d7fca69d7",
+11074
+],
+"lecture_helper/ai/prompts/live_block.md": [
+"01465a32ed56e42780789b4d460c4ca6966f442703521851829aef4d8b18adc8",
+7144
+],
+"lecture_helper/ai/prompts/title.md": [
+"9061072da35a67e4dbb8a0e4a403159c3c7f653860aabd839ae424b9639daaa9",
+766
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/echo.py": [
+"3993038ed6da977843c9d7541a491eb5c603902ed5087d30d105430a89840164",
+1630
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"a6fd6aa8d610dd332003983ea6c3d879205f0d18521011648639992aac224397",
+1907
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"30062a94d0f004c340e048d959f8b8ec7ab7311679a3cb8441dda528cd01542b",
+4376
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/features/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/features/chat.py": [
+"40bf8cede71bf8a91160c259b971e4873bbbed318a7f02fd2553e3eafe59f9c4",
+1974
+],
+"lecture_helper/features/cumulative.py": [
+"2f1f0cab3ade86fe23797e78b70ac0a7a0588456e7d164bc804be995d83c1b8d",
+3448
+],
+"lecture_helper/features/feedback.py": [
+"5009714cadbc94355d77b9f6dd92de6b90538e498d558dc0ca38b2475783842b",
+1693
+],
+"lecture_helper/features/final_doc.py": [
+"a0c090a20144a2e9724e2f145453b58fe39032064c82beeecc84e396ba821be1",
+5717
+],
+"lecture_helper/features/live_notes.py": [
+"9535549164eedab6b9f971128afeac0f7cb9bcfcff808e57665ab086f79b17fc",
+16381
+],
+"lecture_helper/features/notes.py": [
+"c8f247b61b56843d58489ed28cc1b17266bb56b2055168d12b814340ce46834c",
+7600
+],
+"lecture_helper/features/notion_clip.py": [
+"47120a3b98828aba2d366c0eaeaef5d15805992a6ebb0a65f691853572a17956",
+14431
+],
+"lecture_helper/features/questions.py": [
+"4e44e4f76eb54d9a01eda6862c012d73e6eb150159e2063c1350779884a6cc25",
+2637
+],
+"lecture_helper/features/replay.py": [
+"e73509a41337898417ced27fa8a1b276b36c25bf5ad35876f854012b9f59a4b5",
+1488
+],
+"lecture_helper/features/title.py": [
+"1d119fccd53ddc4d8de7895816255764f8d478db8217ac19bfa21e054751a8b5",
+2202
+],
+"lecture_helper/features/visual.py": [
+"31b928e02b58263a8bc470c9f8b8a6e4bb346ae5451d803d4230aaa7f3750989",
+1166
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"14e2f271dbc6d9cb580a9017320976a10e3c849f6f8da76f132b6f5adb41e7bf",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"a749605b546d0acda81a2cc9c5e5c44f241bfb8a8d88a561e244f2ce74b44165",
+1958
+],
+"lecture_helper/session.py": [
+"5d39ab7eaace40314de4f81283c2da21d37cd4813bbdfd3043226ca39b2d7116",
+12923
+],
+"lecture_helper/settings.py": [
+"4ddab92d7e9abc187baf137a48b5da4767a1988a2c37fd80c50599af0be857e8",
+1745
+],
+"lecture_helper/store.py": [
+"fee3813b8d8220a3107faef567d6b4ff37199ca01ab219eff725587825823b6c",
+9179
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/chat_panel.py": [
+"1a43567fc6b83243fd1155fffbc7ff2f7c49b0d1166ec2cf491e98d0f2cd6c36",
+4225
+],
+"lecture_helper/ui/controls.py": [
+"8e6191919e16a2f1465b07b519dd6c022d059f3743e2b821909d84e788926b24",
+3170
+],
+"lecture_helper/ui/editor.py": [
+"d88b6f3f222b4ae97c37801d7e2a8f172c8287413dd8ed8d0124ffeefbba55eb",
+3011
+],
+"lecture_helper/ui/main_window.py": [
+"c9bb09daf89e0b46bd3137d9c401777178ac7c85802635a77466a130da175fb9",
+22222
+],
+"lecture_helper/ui/markdown_view.py": [
+"4885d54458fd6792f7b37e0383b77d6513861bf8a3bf0226aa4105324062ad76",
+2300
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/notes_panel.py": [
+"ed1736eb8f48d24062b65c03a45f3e87996b7a094d1f7ee0fb61fbc2ff7432a4",
+14279
+],
+"lecture_helper/ui/notes_window.py": [
+"00d962a1111cd8483df95f8ca04356e1d0129748d6137b3e24b8a33b510cdc79",
+2293
+],
+"lecture_helper/ui/questions_panel.py": [
+"f997b4187a9f60a90cfd9f39aaa2528d0edb2f27b2adc51c021b7bbb65f2b9a4",
+10323
+],
+"lecture_helper/ui/screen_context.py": [
+"6dd5a0cc533d58798d69ab347bd8348708f57d0821a0ef296d8d2e80b775958f",
+1753
+],
+"lecture_helper/ui/screen_preview.py": [
+"c62814726aa6ccdb54fee60ef1daf296dbd763698eef0a11f1407916e6975b75",
+1980
+],
+"lecture_helper/ui/settings_dialog.py": [
+"b174d3ee47412825bf09316de813003e8ff5340975724a4ca162d76adbed4ab5",
+13738
+],
+"lecture_helper/ui/sidebar.py": [
+"c2d3017c98303a1e3cfa519c0c26760958e991d6072aa166294ee2c0a5aded94",
+4878
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P28": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/ai/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ai/cli.py": [
+"77ec16f95b172493f7f1ddd749a2ddc0c75ea2224edf2f47851b1a44d87dbd55",
+17488
+],
+"lecture_helper/ai/connections.py": [
+"1417b5fdf7479d62400d322024049d10e0f28b55923928aac7d08021cc9646ab",
+2252
+],
+"lecture_helper/ai/jobs.py": [
+"4e7f46caa613b901615c01c20d88144c55b66756d4918b93077009e42a84120f",
+3607
+],
+"lecture_helper/ai/prompts/__init__.py": [
+"448b49e603269f0c847989554e4ef83925a92134024c320839ae4c2afb214c5f",
+188
+],
+"lecture_helper/ai/prompts/chat.md": [
+"de8e7a10a92fff84f5de818af571ce82ee380af2a2d291f4b9e042b980b6047e",
+791
+],
+"lecture_helper/ai/prompts/final_doc.md": [
+"333817208a7c545ee8e4dbb1b627f984b2dc703e2aa5358188749e6d7fca69d7",
+11074
+],
+"lecture_helper/ai/prompts/live_block.md": [
+"01465a32ed56e42780789b4d460c4ca6966f442703521851829aef4d8b18adc8",
+7144
+],
+"lecture_helper/ai/prompts/title.md": [
+"9061072da35a67e4dbb8a0e4a403159c3c7f653860aabd839ae424b9639daaa9",
+766
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/echo.py": [
+"3993038ed6da977843c9d7541a491eb5c603902ed5087d30d105430a89840164",
+1630
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"a6fd6aa8d610dd332003983ea6c3d879205f0d18521011648639992aac224397",
+1907
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"30062a94d0f004c340e048d959f8b8ec7ab7311679a3cb8441dda528cd01542b",
+4376
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/features/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/features/audio_import.py": [
+"f8fddabbdc8d52231c073b747da81d666a80e9037cb5a02e9d870e5be9115863",
+4599
+],
+"lecture_helper/features/chat.py": [
+"40bf8cede71bf8a91160c259b971e4873bbbed318a7f02fd2553e3eafe59f9c4",
+1974
+],
+"lecture_helper/features/cumulative.py": [
+"2f1f0cab3ade86fe23797e78b70ac0a7a0588456e7d164bc804be995d83c1b8d",
+3448
+],
+"lecture_helper/features/feedback.py": [
+"5009714cadbc94355d77b9f6dd92de6b90538e498d558dc0ca38b2475783842b",
+1693
+],
+"lecture_helper/features/final_doc.py": [
+"a0c090a20144a2e9724e2f145453b58fe39032064c82beeecc84e396ba821be1",
+5717
+],
+"lecture_helper/features/live_notes.py": [
+"9535549164eedab6b9f971128afeac0f7cb9bcfcff808e57665ab086f79b17fc",
+16381
+],
+"lecture_helper/features/notes.py": [
+"c8f247b61b56843d58489ed28cc1b17266bb56b2055168d12b814340ce46834c",
+7600
+],
+"lecture_helper/features/notion_clip.py": [
+"47120a3b98828aba2d366c0eaeaef5d15805992a6ebb0a65f691853572a17956",
+14431
+],
+"lecture_helper/features/questions.py": [
+"4e44e4f76eb54d9a01eda6862c012d73e6eb150159e2063c1350779884a6cc25",
+2637
+],
+"lecture_helper/features/replay.py": [
+"e73509a41337898417ced27fa8a1b276b36c25bf5ad35876f854012b9f59a4b5",
+1488
+],
+"lecture_helper/features/title.py": [
+"1d119fccd53ddc4d8de7895816255764f8d478db8217ac19bfa21e054751a8b5",
+2202
+],
+"lecture_helper/features/visual.py": [
+"31b928e02b58263a8bc470c9f8b8a6e4bb346ae5451d803d4230aaa7f3750989",
+1166
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"14e2f271dbc6d9cb580a9017320976a10e3c849f6f8da76f132b6f5adb41e7bf",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"a749605b546d0acda81a2cc9c5e5c44f241bfb8a8d88a561e244f2ce74b44165",
+1958
+],
+"lecture_helper/session.py": [
+"5d39ab7eaace40314de4f81283c2da21d37cd4813bbdfd3043226ca39b2d7116",
+12923
+],
+"lecture_helper/settings.py": [
+"4ddab92d7e9abc187baf137a48b5da4767a1988a2c37fd80c50599af0be857e8",
+1745
+],
+"lecture_helper/store.py": [
+"fee3813b8d8220a3107faef567d6b4ff37199ca01ab219eff725587825823b6c",
+9179
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/chat_panel.py": [
+"1a43567fc6b83243fd1155fffbc7ff2f7c49b0d1166ec2cf491e98d0f2cd6c36",
+4225
+],
+"lecture_helper/ui/controls.py": [
+"8e6191919e16a2f1465b07b519dd6c022d059f3743e2b821909d84e788926b24",
+3170
+],
+"lecture_helper/ui/editor.py": [
+"d88b6f3f222b4ae97c37801d7e2a8f172c8287413dd8ed8d0124ffeefbba55eb",
+3011
+],
+"lecture_helper/ui/main_window.py": [
+"f6acb76a83dc7428ad8b11ce4dce8ea12b21992617cf9757c309e8c059ed47ac",
+24189
+],
+"lecture_helper/ui/markdown_view.py": [
+"4885d54458fd6792f7b37e0383b77d6513861bf8a3bf0226aa4105324062ad76",
+2300
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/notes_panel.py": [
+"ed1736eb8f48d24062b65c03a45f3e87996b7a094d1f7ee0fb61fbc2ff7432a4",
+14279
+],
+"lecture_helper/ui/notes_window.py": [
+"00d962a1111cd8483df95f8ca04356e1d0129748d6137b3e24b8a33b510cdc79",
+2293
+],
+"lecture_helper/ui/questions_panel.py": [
+"f997b4187a9f60a90cfd9f39aaa2528d0edb2f27b2adc51c021b7bbb65f2b9a4",
+10323
+],
+"lecture_helper/ui/screen_context.py": [
+"6dd5a0cc533d58798d69ab347bd8348708f57d0821a0ef296d8d2e80b775958f",
+1753
+],
+"lecture_helper/ui/screen_preview.py": [
+"c62814726aa6ccdb54fee60ef1daf296dbd763698eef0a11f1407916e6975b75",
+1980
+],
+"lecture_helper/ui/settings_dialog.py": [
+"b174d3ee47412825bf09316de813003e8ff5340975724a4ca162d76adbed4ab5",
+13738
+],
+"lecture_helper/ui/sidebar.py": [
+"c2d3017c98303a1e3cfa519c0c26760958e991d6072aa166294ee2c0a5aded94",
+4878
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P29": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/ai/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ai/cli.py": [
+"77ec16f95b172493f7f1ddd749a2ddc0c75ea2224edf2f47851b1a44d87dbd55",
+17488
+],
+"lecture_helper/ai/connections.py": [
+"1417b5fdf7479d62400d322024049d10e0f28b55923928aac7d08021cc9646ab",
+2252
+],
+"lecture_helper/ai/jobs.py": [
+"4e7f46caa613b901615c01c20d88144c55b66756d4918b93077009e42a84120f",
+3607
+],
+"lecture_helper/ai/prompts/__init__.py": [
+"448b49e603269f0c847989554e4ef83925a92134024c320839ae4c2afb214c5f",
+188
+],
+"lecture_helper/ai/prompts/chat.md": [
+"de8e7a10a92fff84f5de818af571ce82ee380af2a2d291f4b9e042b980b6047e",
+791
+],
+"lecture_helper/ai/prompts/final_doc.md": [
+"333817208a7c545ee8e4dbb1b627f984b2dc703e2aa5358188749e6d7fca69d7",
+11074
+],
+"lecture_helper/ai/prompts/live_block.md": [
+"01465a32ed56e42780789b4d460c4ca6966f442703521851829aef4d8b18adc8",
+7144
+],
+"lecture_helper/ai/prompts/title.md": [
+"9061072da35a67e4dbb8a0e4a403159c3c7f653860aabd839ae424b9639daaa9",
+766
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/echo.py": [
+"3993038ed6da977843c9d7541a491eb5c603902ed5087d30d105430a89840164",
+1630
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"a6fd6aa8d610dd332003983ea6c3d879205f0d18521011648639992aac224397",
+1907
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"30062a94d0f004c340e048d959f8b8ec7ab7311679a3cb8441dda528cd01542b",
+4376
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/features/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/features/audio_import.py": [
+"04620f8ad5c9d90806a80d67680cc4d57f9dfb92d61311674145e30abffb1040",
+4687
+],
+"lecture_helper/features/chat.py": [
+"40bf8cede71bf8a91160c259b971e4873bbbed318a7f02fd2553e3eafe59f9c4",
+1974
+],
+"lecture_helper/features/cumulative.py": [
+"2f1f0cab3ade86fe23797e78b70ac0a7a0588456e7d164bc804be995d83c1b8d",
+3448
+],
+"lecture_helper/features/feedback.py": [
+"5009714cadbc94355d77b9f6dd92de6b90538e498d558dc0ca38b2475783842b",
+1693
+],
+"lecture_helper/features/final_doc.py": [
+"a0c090a20144a2e9724e2f145453b58fe39032064c82beeecc84e396ba821be1",
+5717
+],
+"lecture_helper/features/live_notes.py": [
+"9535549164eedab6b9f971128afeac0f7cb9bcfcff808e57665ab086f79b17fc",
+16381
+],
+"lecture_helper/features/notes.py": [
+"c8f247b61b56843d58489ed28cc1b17266bb56b2055168d12b814340ce46834c",
+7600
+],
+"lecture_helper/features/notion_clip.py": [
+"47120a3b98828aba2d366c0eaeaef5d15805992a6ebb0a65f691853572a17956",
+14431
+],
+"lecture_helper/features/playback.py": [
+"36fc0e766bb7357671ab8e901046dae1f75c27ee3e8558cd4f7270792571e18a",
+3399
+],
+"lecture_helper/features/questions.py": [
+"4e44e4f76eb54d9a01eda6862c012d73e6eb150159e2063c1350779884a6cc25",
+2637
+],
+"lecture_helper/features/replay.py": [
+"e73509a41337898417ced27fa8a1b276b36c25bf5ad35876f854012b9f59a4b5",
+1488
+],
+"lecture_helper/features/title.py": [
+"1d119fccd53ddc4d8de7895816255764f8d478db8217ac19bfa21e054751a8b5",
+2202
+],
+"lecture_helper/features/visual.py": [
+"31b928e02b58263a8bc470c9f8b8a6e4bb346ae5451d803d4230aaa7f3750989",
+1166
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"14e2f271dbc6d9cb580a9017320976a10e3c849f6f8da76f132b6f5adb41e7bf",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"a749605b546d0acda81a2cc9c5e5c44f241bfb8a8d88a561e244f2ce74b44165",
+1958
+],
+"lecture_helper/session.py": [
+"2f931e5986289f1a53ee10ea7b8b2abea71c843ddbd146d57b4322fc3b663deb",
+13053
+],
+"lecture_helper/settings.py": [
+"4ddab92d7e9abc187baf137a48b5da4767a1988a2c37fd80c50599af0be857e8",
+1745
+],
+"lecture_helper/store.py": [
+"fee3813b8d8220a3107faef567d6b4ff37199ca01ab219eff725587825823b6c",
+9179
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/chat_panel.py": [
+"1a43567fc6b83243fd1155fffbc7ff2f7c49b0d1166ec2cf491e98d0f2cd6c36",
+4225
+],
+"lecture_helper/ui/controls.py": [
+"8e6191919e16a2f1465b07b519dd6c022d059f3743e2b821909d84e788926b24",
+3170
+],
+"lecture_helper/ui/editor.py": [
+"d88b6f3f222b4ae97c37801d7e2a8f172c8287413dd8ed8d0124ffeefbba55eb",
+3011
+],
+"lecture_helper/ui/main_window.py": [
+"e66935ab4c36ed1b909392965e588365a88391a04b4cb917756ffb07f95a8e65",
+25182
+],
+"lecture_helper/ui/markdown_view.py": [
+"399db4d72db4b8d84983d902046e71e967e07bc13dc4d345835f2bd63c090a5a",
+3259
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/notes_panel.py": [
+"ed1736eb8f48d24062b65c03a45f3e87996b7a094d1f7ee0fb61fbc2ff7432a4",
+14279
+],
+"lecture_helper/ui/notes_window.py": [
+"00d962a1111cd8483df95f8ca04356e1d0129748d6137b3e24b8a33b510cdc79",
+2293
+],
+"lecture_helper/ui/playback_bar.py": [
+"4531c96b67cfbca045a3d6d48fe7aacfd7df66c9b1b9eefb7316ff354ca05b21",
+4605
+],
+"lecture_helper/ui/questions_panel.py": [
+"f997b4187a9f60a90cfd9f39aaa2528d0edb2f27b2adc51c021b7bbb65f2b9a4",
+10323
+],
+"lecture_helper/ui/screen_context.py": [
+"6dd5a0cc533d58798d69ab347bd8348708f57d0821a0ef296d8d2e80b775958f",
+1753
+],
+"lecture_helper/ui/screen_preview.py": [
+"c62814726aa6ccdb54fee60ef1daf296dbd763698eef0a11f1407916e6975b75",
+1980
+],
+"lecture_helper/ui/settings_dialog.py": [
+"b174d3ee47412825bf09316de813003e8ff5340975724a4ca162d76adbed4ab5",
+13738
+],
+"lecture_helper/ui/sidebar.py": [
+"c2d3017c98303a1e3cfa519c0c26760958e991d6072aa166294ee2c0a5aded94",
+4878
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P30": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/ai/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ai/cli.py": [
+"77ec16f95b172493f7f1ddd749a2ddc0c75ea2224edf2f47851b1a44d87dbd55",
+17488
+],
+"lecture_helper/ai/connections.py": [
+"1417b5fdf7479d62400d322024049d10e0f28b55923928aac7d08021cc9646ab",
+2252
+],
+"lecture_helper/ai/jobs.py": [
+"4e7f46caa613b901615c01c20d88144c55b66756d4918b93077009e42a84120f",
+3607
+],
+"lecture_helper/ai/prompts/__init__.py": [
+"448b49e603269f0c847989554e4ef83925a92134024c320839ae4c2afb214c5f",
+188
+],
+"lecture_helper/ai/prompts/chat.md": [
+"de8e7a10a92fff84f5de818af571ce82ee380af2a2d291f4b9e042b980b6047e",
+791
+],
+"lecture_helper/ai/prompts/final_doc.md": [
+"333817208a7c545ee8e4dbb1b627f984b2dc703e2aa5358188749e6d7fca69d7",
+11074
+],
+"lecture_helper/ai/prompts/live_block.md": [
+"01465a32ed56e42780789b4d460c4ca6966f442703521851829aef4d8b18adc8",
+7144
+],
+"lecture_helper/ai/prompts/title.md": [
+"9061072da35a67e4dbb8a0e4a403159c3c7f653860aabd839ae424b9639daaa9",
+766
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/echo.py": [
+"3993038ed6da977843c9d7541a491eb5c603902ed5087d30d105430a89840164",
+1630
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"a6fd6aa8d610dd332003983ea6c3d879205f0d18521011648639992aac224397",
+1907
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"30062a94d0f004c340e048d959f8b8ec7ab7311679a3cb8441dda528cd01542b",
+4376
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/features/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/features/audio_import.py": [
+"04620f8ad5c9d90806a80d67680cc4d57f9dfb92d61311674145e30abffb1040",
+4687
+],
+"lecture_helper/features/chat.py": [
+"40bf8cede71bf8a91160c259b971e4873bbbed318a7f02fd2553e3eafe59f9c4",
+1974
+],
+"lecture_helper/features/cumulative.py": [
+"2f1f0cab3ade86fe23797e78b70ac0a7a0588456e7d164bc804be995d83c1b8d",
+3448
+],
+"lecture_helper/features/feedback.py": [
+"5009714cadbc94355d77b9f6dd92de6b90538e498d558dc0ca38b2475783842b",
+1693
+],
+"lecture_helper/features/final_doc.py": [
+"a0c090a20144a2e9724e2f145453b58fe39032064c82beeecc84e396ba821be1",
+5717
+],
+"lecture_helper/features/live_notes.py": [
+"9535549164eedab6b9f971128afeac0f7cb9bcfcff808e57665ab086f79b17fc",
+16381
+],
+"lecture_helper/features/media_cleanup.py": [
+"f9ce5ec5a472d077f4439c24505bdc42c7744da8c6ceef729843cc8fc678dda0",
+2576
+],
+"lecture_helper/features/notes.py": [
+"c8f247b61b56843d58489ed28cc1b17266bb56b2055168d12b814340ce46834c",
+7600
+],
+"lecture_helper/features/notion_clip.py": [
+"47120a3b98828aba2d366c0eaeaef5d15805992a6ebb0a65f691853572a17956",
+14431
+],
+"lecture_helper/features/playback.py": [
+"36fc0e766bb7357671ab8e901046dae1f75c27ee3e8558cd4f7270792571e18a",
+3399
+],
+"lecture_helper/features/questions.py": [
+"4e44e4f76eb54d9a01eda6862c012d73e6eb150159e2063c1350779884a6cc25",
+2637
+],
+"lecture_helper/features/replay.py": [
+"e73509a41337898417ced27fa8a1b276b36c25bf5ad35876f854012b9f59a4b5",
+1488
+],
+"lecture_helper/features/title.py": [
+"1d119fccd53ddc4d8de7895816255764f8d478db8217ac19bfa21e054751a8b5",
+2202
+],
+"lecture_helper/features/visual.py": [
+"31b928e02b58263a8bc470c9f8b8a6e4bb346ae5451d803d4230aaa7f3750989",
+1166
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"14e2f271dbc6d9cb580a9017320976a10e3c849f6f8da76f132b6f5adb41e7bf",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"a749605b546d0acda81a2cc9c5e5c44f241bfb8a8d88a561e244f2ce74b44165",
+1958
+],
+"lecture_helper/session.py": [
+"3edefd23bd6518d2527bccfd6b945ddc3bee70b19c970356cc0b1003757e2cbe",
+13338
+],
+"lecture_helper/settings.py": [
+"4ddab92d7e9abc187baf137a48b5da4767a1988a2c37fd80c50599af0be857e8",
+1745
+],
+"lecture_helper/store.py": [
+"fee3813b8d8220a3107faef567d6b4ff37199ca01ab219eff725587825823b6c",
+9179
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/chat_panel.py": [
+"1a43567fc6b83243fd1155fffbc7ff2f7c49b0d1166ec2cf491e98d0f2cd6c36",
+4225
+],
+"lecture_helper/ui/controls.py": [
+"8e6191919e16a2f1465b07b519dd6c022d059f3743e2b821909d84e788926b24",
+3170
+],
+"lecture_helper/ui/editor.py": [
+"d88b6f3f222b4ae97c37801d7e2a8f172c8287413dd8ed8d0124ffeefbba55eb",
+3011
+],
+"lecture_helper/ui/main_window.py": [
+"37115d535fa3a769b652717648d3f3ae7ea0232e1dc5235d64148a43c56cd0c8",
+26005
+],
+"lecture_helper/ui/markdown_view.py": [
+"399db4d72db4b8d84983d902046e71e967e07bc13dc4d345835f2bd63c090a5a",
+3259
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/notes_panel.py": [
+"ed1736eb8f48d24062b65c03a45f3e87996b7a094d1f7ee0fb61fbc2ff7432a4",
+14279
+],
+"lecture_helper/ui/notes_window.py": [
+"00d962a1111cd8483df95f8ca04356e1d0129748d6137b3e24b8a33b510cdc79",
+2293
+],
+"lecture_helper/ui/playback_bar.py": [
+"d146c3ff96494e8cfd82c9e0d2fd851bfdf66b3daae2bb26c91689112b0edcc4",
+4668
+],
+"lecture_helper/ui/questions_panel.py": [
+"f997b4187a9f60a90cfd9f39aaa2528d0edb2f27b2adc51c021b7bbb65f2b9a4",
+10323
+],
+"lecture_helper/ui/screen_context.py": [
+"6dd5a0cc533d58798d69ab347bd8348708f57d0821a0ef296d8d2e80b775958f",
+1753
+],
+"lecture_helper/ui/screen_preview.py": [
+"c62814726aa6ccdb54fee60ef1daf296dbd763698eef0a11f1407916e6975b75",
+1980
+],
+"lecture_helper/ui/settings_dialog.py": [
+"b174d3ee47412825bf09316de813003e8ff5340975724a4ca162d76adbed4ab5",
+13738
+],
+"lecture_helper/ui/sidebar.py": [
+"c2d3017c98303a1e3cfa519c0c26760958e991d6072aa166294ee2c0a5aded94",
+4878
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P31": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/ai/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ai/cli.py": [
+"77ec16f95b172493f7f1ddd749a2ddc0c75ea2224edf2f47851b1a44d87dbd55",
+17488
+],
+"lecture_helper/ai/connections.py": [
+"1417b5fdf7479d62400d322024049d10e0f28b55923928aac7d08021cc9646ab",
+2252
+],
+"lecture_helper/ai/jobs.py": [
+"4e7f46caa613b901615c01c20d88144c55b66756d4918b93077009e42a84120f",
+3607
+],
+"lecture_helper/ai/prompts/__init__.py": [
+"448b49e603269f0c847989554e4ef83925a92134024c320839ae4c2afb214c5f",
+188
+],
+"lecture_helper/ai/prompts/chat.md": [
+"de8e7a10a92fff84f5de818af571ce82ee380af2a2d291f4b9e042b980b6047e",
+791
+],
+"lecture_helper/ai/prompts/final_doc.md": [
+"333817208a7c545ee8e4dbb1b627f984b2dc703e2aa5358188749e6d7fca69d7",
+11074
+],
+"lecture_helper/ai/prompts/live_block.md": [
+"01465a32ed56e42780789b4d460c4ca6966f442703521851829aef4d8b18adc8",
+7144
+],
+"lecture_helper/ai/prompts/title.md": [
+"9061072da35a67e4dbb8a0e4a403159c3c7f653860aabd839ae424b9639daaa9",
+766
+],
+"lecture_helper/app.py": [
+"2929e5d55a42252187051e092d2612ee5828219161e245c79131cbbab4e1f39e",
+348
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/echo.py": [
+"3993038ed6da977843c9d7541a491eb5c603902ed5087d30d105430a89840164",
+1630
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"a6fd6aa8d610dd332003983ea6c3d879205f0d18521011648639992aac224397",
+1907
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"30062a94d0f004c340e048d959f8b8ec7ab7311679a3cb8441dda528cd01542b",
+4376
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/features/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/features/audio_import.py": [
+"04620f8ad5c9d90806a80d67680cc4d57f9dfb92d61311674145e30abffb1040",
+4687
+],
+"lecture_helper/features/chat.py": [
+"40bf8cede71bf8a91160c259b971e4873bbbed318a7f02fd2553e3eafe59f9c4",
+1974
+],
+"lecture_helper/features/cumulative.py": [
+"2f1f0cab3ade86fe23797e78b70ac0a7a0588456e7d164bc804be995d83c1b8d",
+3448
+],
+"lecture_helper/features/feedback.py": [
+"5009714cadbc94355d77b9f6dd92de6b90538e498d558dc0ca38b2475783842b",
+1693
+],
+"lecture_helper/features/final_doc.py": [
+"a0c090a20144a2e9724e2f145453b58fe39032064c82beeecc84e396ba821be1",
+5717
+],
+"lecture_helper/features/live_notes.py": [
+"9535549164eedab6b9f971128afeac0f7cb9bcfcff808e57665ab086f79b17fc",
+16381
+],
+"lecture_helper/features/media_cleanup.py": [
+"f9ce5ec5a472d077f4439c24505bdc42c7744da8c6ceef729843cc8fc678dda0",
+2576
+],
+"lecture_helper/features/notes.py": [
+"c8f247b61b56843d58489ed28cc1b17266bb56b2055168d12b814340ce46834c",
+7600
+],
+"lecture_helper/features/notion_clip.py": [
+"47120a3b98828aba2d366c0eaeaef5d15805992a6ebb0a65f691853572a17956",
+14431
+],
+"lecture_helper/features/playback.py": [
+"36fc0e766bb7357671ab8e901046dae1f75c27ee3e8558cd4f7270792571e18a",
+3399
+],
+"lecture_helper/features/questions.py": [
+"4e44e4f76eb54d9a01eda6862c012d73e6eb150159e2063c1350779884a6cc25",
+2637
+],
+"lecture_helper/features/replay.py": [
+"e73509a41337898417ced27fa8a1b276b36c25bf5ad35876f854012b9f59a4b5",
+1488
+],
+"lecture_helper/features/title.py": [
+"1d119fccd53ddc4d8de7895816255764f8d478db8217ac19bfa21e054751a8b5",
+2202
+],
+"lecture_helper/features/visual.py": [
+"31b928e02b58263a8bc470c9f8b8a6e4bb346ae5451d803d4230aaa7f3750989",
+1166
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"14e2f271dbc6d9cb580a9017320976a10e3c849f6f8da76f132b6f5adb41e7bf",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"a749605b546d0acda81a2cc9c5e5c44f241bfb8a8d88a561e244f2ce74b44165",
+1958
+],
+"lecture_helper/session.py": [
+"3edefd23bd6518d2527bccfd6b945ddc3bee70b19c970356cc0b1003757e2cbe",
+13338
+],
+"lecture_helper/settings.py": [
+"4ddab92d7e9abc187baf137a48b5da4767a1988a2c37fd80c50599af0be857e8",
+1745
+],
+"lecture_helper/store.py": [
+"fee3813b8d8220a3107faef567d6b4ff37199ca01ab219eff725587825823b6c",
+9179
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/chat_panel.py": [
+"1a43567fc6b83243fd1155fffbc7ff2f7c49b0d1166ec2cf491e98d0f2cd6c36",
+4225
+],
+"lecture_helper/ui/controls.py": [
+"8e6191919e16a2f1465b07b519dd6c022d059f3743e2b821909d84e788926b24",
+3170
+],
+"lecture_helper/ui/editor.py": [
+"d88b6f3f222b4ae97c37801d7e2a8f172c8287413dd8ed8d0124ffeefbba55eb",
+3011
+],
+"lecture_helper/ui/find_bar.py": [
+"71ee8d8c6fca1ce61bf3d9592befb734a5d9fb00bb95d1c41a8909fcb672ddf2",
+4218
+],
+"lecture_helper/ui/main_window.py": [
+"56f9bc9a0fd7110aa3d04c907cfb8ed761f2c19d0ccfda95fa0ec3e0a1cc396f",
+28590
+],
+"lecture_helper/ui/markdown_view.py": [
+"399db4d72db4b8d84983d902046e71e967e07bc13dc4d345835f2bd63c090a5a",
+3259
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/notes_panel.py": [
+"ed1736eb8f48d24062b65c03a45f3e87996b7a094d1f7ee0fb61fbc2ff7432a4",
+14279
+],
+"lecture_helper/ui/notes_window.py": [
+"00d962a1111cd8483df95f8ca04356e1d0129748d6137b3e24b8a33b510cdc79",
+2293
+],
+"lecture_helper/ui/playback_bar.py": [
+"d146c3ff96494e8cfd82c9e0d2fd851bfdf66b3daae2bb26c91689112b0edcc4",
+4668
+],
+"lecture_helper/ui/questions_panel.py": [
+"f997b4187a9f60a90cfd9f39aaa2528d0edb2f27b2adc51c021b7bbb65f2b9a4",
+10323
+],
+"lecture_helper/ui/screen_context.py": [
+"6dd5a0cc533d58798d69ab347bd8348708f57d0821a0ef296d8d2e80b775958f",
+1753
+],
+"lecture_helper/ui/screen_preview.py": [
+"c62814726aa6ccdb54fee60ef1daf296dbd763698eef0a11f1407916e6975b75",
+1980
+],
+"lecture_helper/ui/settings_dialog.py": [
+"b174d3ee47412825bf09316de813003e8ff5340975724a4ca162d76adbed4ab5",
+13738
+],
+"lecture_helper/ui/sidebar.py": [
+"c2d3017c98303a1e3cfa519c0c26760958e991d6072aa166294ee2c0a5aded94",
+4878
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+},
+"P32": {
+".python-version": [
+"7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+5
+],
+"lecture_helper/__init__.py": [
+"a759336c4f44152b54c242aacf823e167f37a26d938a0695bb181d2feeb96303",
+80
+],
+"lecture_helper/__main__.py": [
+"bc5c0c4e1f71fea4c19ca1d38df0042fbb59ab5c9d7293afbab4a4f2197452d1",
+1027
+],
+"lecture_helper/ai/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ai/cli.py": [
+"77ec16f95b172493f7f1ddd749a2ddc0c75ea2224edf2f47851b1a44d87dbd55",
+17488
+],
+"lecture_helper/ai/connections.py": [
+"1417b5fdf7479d62400d322024049d10e0f28b55923928aac7d08021cc9646ab",
+2252
+],
+"lecture_helper/ai/jobs.py": [
+"4e7f46caa613b901615c01c20d88144c55b66756d4918b93077009e42a84120f",
+3607
+],
+"lecture_helper/ai/prompts/__init__.py": [
+"448b49e603269f0c847989554e4ef83925a92134024c320839ae4c2afb214c5f",
+188
+],
+"lecture_helper/ai/prompts/chat.md": [
+"de8e7a10a92fff84f5de818af571ce82ee380af2a2d291f4b9e042b980b6047e",
+791
+],
+"lecture_helper/ai/prompts/final_doc.md": [
+"333817208a7c545ee8e4dbb1b627f984b2dc703e2aa5358188749e6d7fca69d7",
+11074
+],
+"lecture_helper/ai/prompts/live_block.md": [
+"01465a32ed56e42780789b4d460c4ca6966f442703521851829aef4d8b18adc8",
+7144
+],
+"lecture_helper/ai/prompts/title.md": [
+"9061072da35a67e4dbb8a0e4a403159c3c7f653860aabd839ae424b9639daaa9",
+766
+],
+"lecture_helper/app.py": [
+"9b7a252395b83b17f746eebbdd92acf67bd8786e5f65e5362e4d0597fa1b5901",
+1462
+],
+"lecture_helper/asr/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/asr/engine.py": [
+"2952b88a4f010ffc5dfecad141c538a838111435b5e743247b983a0851518f76",
+7426
+],
+"lecture_helper/asr/live.py": [
+"bda0f9a95a9a5d88e5e73be5d7b62c3960a2e3653ed6bae14d20dfaa3ff2772a",
+4918
+],
+"lecture_helper/audio/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/audio/devices.py": [
+"46f5bcfa46e34c1fc53e72d85eb577085bf0fe53d9bee401d71e08a886b788b0",
+513
+],
+"lecture_helper/audio/echo.py": [
+"3993038ed6da977843c9d7541a491eb5c603902ed5087d30d105430a89840164",
+1630
+],
+"lecture_helper/audio/loopback_mac.py": [
+"b05a27d11f18d57c35cc5a44cee7a5cb62dbad10f84e779b16c06966f6cd7f27",
+4171
+],
+"lecture_helper/audio/loopback_win.py": [
+"9c5416e564883f16c746ba03ab6ae2385da281cffa0003fa9a0246283c3219fa",
+1439
+],
+"lecture_helper/audio/mixer.py": [
+"a6fd6aa8d610dd332003983ea6c3d879205f0d18521011648639992aac224397",
+1907
+],
+"lecture_helper/audio/recorder.py": [
+"94aafae43652643fac034a1aa6231c466ec870deb1ec9b6e8321c7f643b0e212",
+1220
+],
+"lecture_helper/audio/sources.py": [
+"30062a94d0f004c340e048d959f8b8ec7ab7311679a3cb8441dda528cd01542b",
+4376
+],
+"lecture_helper/audio/vad.py": [
+"2a2a56282154557dd1eb62a37157880873d19050d10d60886d3319cab0eff719",
+1224
+],
+"lecture_helper/clock.py": [
+"76747e5f0c17f3126eff22ff59041903502f5e80da847409ae871c1515f7d2e9",
+537
+],
+"lecture_helper/features/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/features/audio_import.py": [
+"04620f8ad5c9d90806a80d67680cc4d57f9dfb92d61311674145e30abffb1040",
+4687
+],
+"lecture_helper/features/chat.py": [
+"40bf8cede71bf8a91160c259b971e4873bbbed318a7f02fd2553e3eafe59f9c4",
+1974
+],
+"lecture_helper/features/cumulative.py": [
+"2f1f0cab3ade86fe23797e78b70ac0a7a0588456e7d164bc804be995d83c1b8d",
+3448
+],
+"lecture_helper/features/feedback.py": [
+"5009714cadbc94355d77b9f6dd92de6b90538e498d558dc0ca38b2475783842b",
+1693
+],
+"lecture_helper/features/final_doc.py": [
+"a0c090a20144a2e9724e2f145453b58fe39032064c82beeecc84e396ba821be1",
+5717
+],
+"lecture_helper/features/live_notes.py": [
+"9535549164eedab6b9f971128afeac0f7cb9bcfcff808e57665ab086f79b17fc",
+16381
+],
+"lecture_helper/features/media_cleanup.py": [
+"f9ce5ec5a472d077f4439c24505bdc42c7744da8c6ceef729843cc8fc678dda0",
+2576
+],
+"lecture_helper/features/notes.py": [
+"c8f247b61b56843d58489ed28cc1b17266bb56b2055168d12b814340ce46834c",
+7600
+],
+"lecture_helper/features/notion_clip.py": [
+"47120a3b98828aba2d366c0eaeaef5d15805992a6ebb0a65f691853572a17956",
+14431
+],
+"lecture_helper/features/playback.py": [
+"36fc0e766bb7357671ab8e901046dae1f75c27ee3e8558cd4f7270792571e18a",
+3399
+],
+"lecture_helper/features/questions.py": [
+"4e44e4f76eb54d9a01eda6862c012d73e6eb150159e2063c1350779884a6cc25",
+2637
+],
+"lecture_helper/features/record_links.py": [
+"2de12610dfb6397dc6bbd621167b32b3356552b69612c5c6a3a83fcb52987b77",
+2855
+],
+"lecture_helper/features/replay.py": [
+"e73509a41337898417ced27fa8a1b276b36c25bf5ad35876f854012b9f59a4b5",
+1488
+],
+"lecture_helper/features/title.py": [
+"1d119fccd53ddc4d8de7895816255764f8d478db8217ac19bfa21e054751a8b5",
+2202
+],
+"lecture_helper/features/visual.py": [
+"31b928e02b58263a8bc470c9f8b8a6e4bb346ae5451d803d4230aaa7f3750989",
+1166
+],
+"lecture_helper/paths.py": [
+"7937cf41073a4db0a3c2a25e0dfba43b4052cccea8a54d87bcaf093eddde1e32",
+912
+],
+"lecture_helper/screen/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/screen/capture.py": [
+"14e2f271dbc6d9cb580a9017320976a10e3c849f6f8da76f132b6f5adb41e7bf",
+6491
+],
+"lecture_helper/screen/exclude.py": [
+"30fa36ce6294be17eacd1efed8a637ffc8dae6247b96acae971204754902007c",
+950
+],
+"lecture_helper/screen/monitors.py": [
+"192d1df235170c299267cf32a472b94b4830870e4cdab3cc01b3b5bae150eb3a",
+1095
+],
+"lecture_helper/selftest.py": [
+"f8a6a9ad3e85e17944c949166f8dfcf6941fe6c7fae19be52c149fb09446ce7b",
+234
+],
+"lecture_helper/services.py": [
+"a749605b546d0acda81a2cc9c5e5c44f241bfb8a8d88a561e244f2ce74b44165",
+1958
+],
+"lecture_helper/session.py": [
+"3edefd23bd6518d2527bccfd6b945ddc3bee70b19c970356cc0b1003757e2cbe",
+13338
+],
+"lecture_helper/settings.py": [
+"4ddab92d7e9abc187baf137a48b5da4767a1988a2c37fd80c50599af0be857e8",
+1745
+],
+"lecture_helper/store.py": [
+"fee3813b8d8220a3107faef567d6b4ff37199ca01ab219eff725587825823b6c",
+9179
+],
+"lecture_helper/ui/__init__.py": [
+"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+0
+],
+"lecture_helper/ui/chat_panel.py": [
+"1a43567fc6b83243fd1155fffbc7ff2f7c49b0d1166ec2cf491e98d0f2cd6c36",
+4225
+],
+"lecture_helper/ui/controls.py": [
+"8e6191919e16a2f1465b07b519dd6c022d059f3743e2b821909d84e788926b24",
+3170
+],
+"lecture_helper/ui/editor.py": [
+"d88b6f3f222b4ae97c37801d7e2a8f172c8287413dd8ed8d0124ffeefbba55eb",
+3011
+],
+"lecture_helper/ui/find_bar.py": [
+"71ee8d8c6fca1ce61bf3d9592befb734a5d9fb00bb95d1c41a8909fcb672ddf2",
+4218
+],
+"lecture_helper/ui/main_window.py": [
+"a8f4018e796a906b02e99b1a32528ca674e4f1a06c724231257c0d778485803a",
+30225
+],
+"lecture_helper/ui/markdown_view.py": [
+"399db4d72db4b8d84983d902046e71e967e07bc13dc4d345835f2bd63c090a5a",
+3259
+],
+"lecture_helper/ui/monitor_map.py": [
+"84104ba89376081be62dda0050e2725d2a2e4d190b75b63b60fc51b9731c57e0",
+2899
+],
+"lecture_helper/ui/notes_panel.py": [
+"ed1736eb8f48d24062b65c03a45f3e87996b7a094d1f7ee0fb61fbc2ff7432a4",
+14279
+],
+"lecture_helper/ui/notes_window.py": [
+"00d962a1111cd8483df95f8ca04356e1d0129748d6137b3e24b8a33b510cdc79",
+2293
+],
+"lecture_helper/ui/playback_bar.py": [
+"d146c3ff96494e8cfd82c9e0d2fd851bfdf66b3daae2bb26c91689112b0edcc4",
+4668
+],
+"lecture_helper/ui/questions_panel.py": [
+"f997b4187a9f60a90cfd9f39aaa2528d0edb2f27b2adc51c021b7bbb65f2b9a4",
+10323
+],
+"lecture_helper/ui/screen_context.py": [
+"6dd5a0cc533d58798d69ab347bd8348708f57d0821a0ef296d8d2e80b775958f",
+1753
+],
+"lecture_helper/ui/screen_preview.py": [
+"c62814726aa6ccdb54fee60ef1daf296dbd763698eef0a11f1407916e6975b75",
+1980
+],
+"lecture_helper/ui/settings_dialog.py": [
+"b174d3ee47412825bf09316de813003e8ff5340975724a4ca162d76adbed4ab5",
+13738
+],
+"lecture_helper/ui/sidebar.py": [
+"c2d3017c98303a1e3cfa519c0c26760958e991d6072aa166294ee2c0a5aded94",
+4878
+],
+"lecture_helper/ui/transcript_panel.py": [
+"13ae480b875319fd0a6423e4a95429b15d2f5b418aa1a2c3fdd81c6d1dc045e5",
+5966
+],
+"pyproject.toml": [
+"c2cc94ee2889d0ef78223a4a1261aacffb5c4466f968912314244649670e728b",
+1264
+],
+"uv.lock": [
+"fc9c7931d15c9d370f17e6e5866d284af95647ebfe7ddab42fea8725537f309d",
+89398
+]
+}
+}

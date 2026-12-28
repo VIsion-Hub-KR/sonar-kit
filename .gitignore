@@ -1,0 +1,7 @@
+# 수강생이 만드는 앱과 실행 중에 생기는 파일
+/app/
+/app_보관_*/
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
