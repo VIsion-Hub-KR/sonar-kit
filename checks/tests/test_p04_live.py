@@ -1,5 +1,6 @@
 import json
 import sys
+import time
 
 import numpy as np
 from PySide6.QtCore import QCoreApplication, QElapsedTimer
@@ -128,6 +129,24 @@ def test_record_snapshot_is_json(app_home):
     data = json.loads((record.folder / "record.json").read_text(encoding="utf-8"))
     assert data["schema"] == 1 and data["paragraphs"][0]["text"] == "하나"
     assert (record.folder / "전사 전체.txt").read_text(encoding="utf-8").strip().endswith("하나")
+
+
+def test_record_times_are_saved_as_numbers(qtbot, app_home):
+    """만든 시각·마친 시각은 time.time() 숫자로 저장한다. 글자로 저장하면 뒤 번호(P26)의 기록 목록이 정렬하지 못한다."""
+    from lecture_helper.session import LectureController
+    mic = FakeSource("mic", np.zeros(16000, np.float32))
+    services = make_services(make_sources=lambda settings: [mic], make_engine=lambda settings: FakeTranscriber(),
+                             make_echo_canceller=lambda settings: None)
+    before = time.time()
+    controller = LectureController(services, threaded=False)
+    record = controller.new_record()
+    controller.start()
+    controller.stop()
+    data = json.loads((record.folder / "record.json").read_text(encoding="utf-8"))
+    for key in ("created_at", "closed_at"):
+        assert isinstance(data[key], (int, float)), f"record.json의 {key}는 time.time() 숫자여야 한다: {data[key]!r}"
+        assert before - 1 <= data[key] <= time.time() + 1
+    assert RecordStore().open(record.id).created_at == data["created_at"]
 
 
 def window_with_record(qtbot):

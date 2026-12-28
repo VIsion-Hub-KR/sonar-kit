@@ -1,4 +1,5 @@
 import hashlib
+import json
 import time
 from datetime import datetime
 
@@ -87,6 +88,28 @@ def test_restore_last_selected(qtbot):
     again = window(qtbot)
     assert again.controller.record is not None and again.controller.record.id == records[1].id
     assert Settings.load().ui["last_record"] == records[1].id
+
+
+def test_records_with_text_times_still_open(qtbot):
+    """앞 번호에서 만든 앱이 시각을 글자로 저장한 기록이 섞여 있어도 창이 열리고 최신순으로 보인다."""
+    records = make_records(3)
+    stamp = datetime(2026, 11, 1, 1, 21)
+    for record, value in ((records[0], stamp.isoformat()), (records[1], "모르는 시각")):
+        path = record.folder / "record.json"
+        data = json.loads(path.read_text(encoding="utf-8"))
+        data["created_at"] = data["closed_at"] = value
+        path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    settings = Settings.load()
+    settings.ui["last_record"] = records[0].id
+    settings.save()
+    w = window(qtbot)
+    items = w.findChild(QWidget, "sidebar").findChild(QListWidget, "recordList")
+    texts = [items.item(i).text() for i in range(items.count())]
+    assert [t[:5] for t in texts] == ["기록 02", "기록 00", "기록 01"]
+    assert format_date(stamp.timestamp()) in texts[1]
+    opened = w.controller.record
+    assert opened.id == records[0].id and opened.created_at == stamp.timestamp()
+    assert all(s.closed for s in RecordStore().list() if s.id != records[2].id)
 
 
 def test_switch_fast(qtbot, monkeypatch):
